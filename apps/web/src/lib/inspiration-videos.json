@@ -1,0 +1,1336 @@
+{
+  "source": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+  "license": "MIT License. Copyright (c) 2026 yihui-dev. The list and prompts are from awesome-opus5-5-videos; each video belongs to its creator (see postUrl) and is served by skillry.dev.",
+  "videoBase": "https://media.skillry.dev/opus-5-5",
+  "videos": [
+    {
+      "slug": "moritzkremb-466494",
+      "title": "I want you to create a highly professional SaaS product launch video.",
+      "author": "moritzkremb",
+      "postUrl": "https://x.com/moritzkremb/status/2103066071838466494",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "I want you to create a highly professional SaaS product launch video. Go and find some SaaS, preferably just one that people know, so it's easier to identify with it. Pick that, and then make sure to get actual assets and images and all of that stuff from the internet. Turn it into these typical, very professionally edited, motion-graphics-styled product launch videos that you see people making on Twitter when they launch new SaaS products (which are showing off the features, the benefits, and all of these things).",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/moritzkremb-466494/original.dc5bd867e2.webp"
+    },
+    {
+      "slug": "melvynx-638493",
+      "title": "make a dynamic 15-second motion graphics video that shows what an…",
+      "author": "melvynx",
+      "postUrl": "https://x.com/melvynx/status/2103714680577638493",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg",
+        "gsap"
+      ],
+      "prompt": "make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are for <website url>",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/melvynx-638493/original.93566e677b.webp"
+    },
+    {
+      "slug": "ajith-io-208546",
+      "title": "Research Distilbook.Make a dynamic 40-second motion graphics video…",
+      "author": "ajith_io",
+      "postUrl": "https://x.com/ajith_io/status/2103469807375208546",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg",
+        "gsap",
+        "css"
+      ],
+      "prompt": "Research Distilbook.Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are. like it's your showreel - Go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ajith-io-208546/original.e545567a26.webp"
+    },
+    {
+      "slug": "daniel-mac8-306214",
+      "title": "I want to try something different here.",
+      "author": "daniel_mac8",
+      "postUrl": "https://x.com/daniel_mac8/status/2103824976713306214",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "I want to try something different here. You should act as a  world-class animator and create an animation to go along with an  X post that talks about how Ultra Code and Claude Code are now  much more relevant due to the efficiency of Opus 5.5. You can use it without annihilating your usage limits \n\nthe style of the video here\n/Users/danielmcateer/Downloads/jvnZ3SyyxxajVatp.mp4\n\nWhat I had in mind was start with Claude Code in the terminal from the first attached video, with me navigating to the 'ultracode' reasoning effort, then exploding into a scene where the Claude icon characters similar to what's in the second video are shooting an action video and it's representing using Claude Code dynamic workflows editing a video.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/daniel-mac8-306214/original.0a435a156b.webp"
+    },
+    {
+      "slug": "prasad-pilla-496049",
+      "title": "make a dynamic 15 second motion graphics video that shows what an…",
+      "author": "prasad_pilla",
+      "postUrl": "https://x.com/prasad_pilla/status/2103728953785496049",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "make a dynamic 15 second motion graphics video that shows what an incredible motion designer you are, for \n@tryAlanAI\n. go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/prasad-pilla-496049/original.398382b93d.webp"
+    },
+    {
+      "slug": "itsolelehmann-762215",
+      "title": "4 seasons passing outside a train window, a cozy carriage, a cup…",
+      "author": "itsolelehmann",
+      "postUrl": "https://x.com/itsolelehmann/status/2103124033365762215",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "4 seasons passing outside a train window, a cozy carriage, a cup of coffee on the table, Grand Budapest Hotel style",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/itsolelehmann-762215/original.5af36203cb.webp"
+    },
+    {
+      "slug": "ishaaqahamed-107563",
+      "title": "Make a dynamic 15-second motion graphics video that shows why…",
+      "author": "Ishaaqahamed",
+      "postUrl": "https://x.com/Ishaaqahamed/status/2103837917538107563",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Make a dynamic 15-second motion graphics video that shows why [your product] is the best at [what it does], like a showreel. Go all out: 1080×1080, 1s hook, loop.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ishaaqahamed-107563/original.56f7461a25.webp"
+    },
+    {
+      "slug": "heyiammallik-293397",
+      "title": "you are a pro motion designer.",
+      "author": "heyiammallik",
+      "postUrl": "https://x.com/heyiammallik/status/2103837803587293397",
+      "category": "motion",
+      "tags": [
+        "threejs",
+        "canvas"
+      ],
+      "prompt": "you are a pro motion designer. analyze my portfolio and make a ~30 second video from it. check what are the recent trending techniques used for motion and sound design. question your strategy and plan, if it doesn't feel like done by a pro designer, start over. every frame matters from the first frame to the final frame. go crazy",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/heyiammallik-293397/original.7068f7995f.webp"
+    },
+    {
+      "slug": "ann-nnng-852885",
+      "title": "Make a dynamic 15-second motion graphics video that shows what an…",
+      "author": "ann_nnng",
+      "postUrl": "https://x.com/ann_nnng/status/2103723183899852885",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are. The content should focus on [your product]. You should visit the pages first to learn about the product, then write the video content yourself.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ann-nnng-852885/original.71bdae79b3.webp"
+    },
+    {
+      "slug": "ajith-io-615243",
+      "title": "Take reference from the given video (download it) and use the same…",
+      "author": "ajith_io",
+      "postUrl": "https://x.com/ajith_io/status/2103541149709615243",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "particles"
+      ],
+      "prompt": "Take reference from the given video (download it) and use the same visual style.\nand Research about Distilbook. Make a dynamic 30-second motion graphics video on Distilbook that shows what an incredible motion designer you are. like it's your showreel - Go all out.\nOne thing to keep in mind: it should be cool as fck.\n",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ajith-io-615243/original.cd413c6a04.webp"
+    },
+    {
+      "slug": "0xfemyn-137833",
+      "title": "make a dynamic 15-second motion graphics video for AIsa.",
+      "author": "0xfemyn",
+      "postUrl": "https://x.com/0xfemyn/status/2103796337041137833",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg",
+        "css"
+      ],
+      "prompt": "make a dynamic 15-second motion graphics video for AIsa. Go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/0xfemyn-137833/original.a64edb613d.webp"
+    },
+    {
+      "slug": "prasenx-693512",
+      "title": "make a dynamic 15-second motion graphics video that shows what an…",
+      "author": "prasenx",
+      "postUrl": "https://x.com/prasenx/status/2103538744695693512",
+      "category": "motion",
+      "tags": [
+        "shader",
+        "canvas",
+        "audio"
+      ],
+      "prompt": "make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.\n\ncompose the soundtrack yourself, fully synthesized in code. no samples, no audio files, no VST instruments. every cut and transition must land on the beat.\n\n1920x1080, 60fps. render the final video with the music mixed in as an MP4 and tell me where it's saved.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/prasenx-693512/original.515f6345fb.webp"
+    },
+    {
+      "slug": "brainextends-606193",
+      "title": "Create a complete, polished Spotify-themed motion graphics video…",
+      "author": "brainextends",
+      "postUrl": "https://x.com/brainextends/status/2103801834930606193",
+      "category": "motion",
+      "tags": [
+        "shader",
+        "svg"
+      ],
+      "prompt": "Create a complete, polished Spotify-themed motion graphics video from the following brief. This prompt is self-contained: no reference video or supplied assets are required.\n\n<deliverables> An 18-second MP4 at 1920×1080 and true 60 fps, with music and subtle sound effects Complete editable source Build, render, inspect, and refine the animation before delivering it Do not stop at a storyboard, still images, or an implementation plan </deliverables>\n<art_direction>\nA premium music-product film presented inside a large, nearly black rounded rectangular stage\nThe stage occupies roughly 80% of the canvas width and 75% of its height, centered horizontally and slightly below the vertical center\nOutside the stage, use a soft atmospheric green background: luminous emerald near the upper-left corner, deeper forest green toward the sides, fading to near-black at the bottom\nInside the stage:\nNear-black background\nWhite primary typography\nMuted gray secondary text\nSpotify green # 1ED760 for emphasis and controls\nOne clean sans-serif font, such as Geist or Inter\nConsistent icon strokes and restrained shadows\nKeep compositions compact and centered, with substantial negative space\nText should feel like music-product advertising, not oversized presentation headings\nDo not add an outer caption, creator watermark, decorative footer, or progress counter\n</art_direction>\n\n<artwork> Create original square album artwork for a fictional track called “Glass Tides” by “AURA”\nThe hero cover is an abstract macro image of flowing pearlescent liquid silk and molten glass\nUse pastel lavender, powder cyan, blush pink, champagne gold, and subtle mint\nInclude broad three-dimensional folds, realistic reflective highlights, delicate striations, and a prominent sweeping S-shaped fold\nFill the square edge to edge\nNo text, logo, or border on this hero artwork\nUse this same artwork consistently throughout the film\n\nCreate additional designed playlist sleeves:\n“Late Nights” in mustard yellow\n“Good Energy” in pink\n“Deep Focus” in blue\n“Daily Mix 1”, “Daily Mix 2”, and “Daily Mix 3” in complementary colors\n\nThese should look like finished graphic-design covers, with bold typography and simple geometric motifs\n</artwork>\n\n<timeline> 0.0–0.6 seconds: A green Spotify icon grows smoothly into the center of the dark stage Give it a confident arrival with minimal overshoot\n0.6–1.5 seconds:\nThe icon transitions into a small Spotify identity above two centered lines:\n“Discover”\n“new music”\nThe first line is white; the second is green\nReveal them with short masked vertical movements\n1.5–2.4 seconds:\nA stylized Spotify desktop interface rises into view\nShow a slim sidebar, “Made for you”, three album cards, and small supporting rows\nUse a subtle perspective tilt during the entrance, settling toward a frontal view\n2.4–3.2 seconds:\nMove closer to the three featured covers\nShow “New for you” above them\nKeep the artwork crisp, with short album titles beneath\nA narrow rounded player bar now anchors the bottom of the stage\n3.2–4.0 seconds:\nThe featured cards withdraw into a compact “Fresh finds” list\nReveal four song rows with a slight stagger\nEach row contains a thumbnail, short track title, artist, and a small menu icon\n4.0–4.9 seconds:\nTransition into a horizontal strip of colorful playlist covers\nHeading: “Every mood”\nSupporting line: “Find what moves you”\nThe strip slides smoothly sideways, with edge cards partially cropped by the stage\n4.9–5.8 seconds:\nA compact search field appears\nType “Glass Tides”\nReveal one selected result beneath it, with the iridescent artwork, “AURA”, and a green play icon\n\n5.8–6.6 seconds:\nThe selected artwork expands into a large centered cover\nReveal “Glass Tides” underneath, followed by “AURA” in green\nKeep the player bar visible\n6.6–7.5 seconds:\nThe same cover slides left\nTrack information appears on the right:\n“Glass Tides”\n“AURA”\n“A new frequency”\nAdd a rounded green Play button\nCoordinate the cover movement and text reveals\n7.5–8.3 seconds:\nA brief brand-color transformation fills the inner stage with green\nThe artwork contracts into a smaller centered tile\nPlace a small dark Spotify identity underneath\nThe player briefly recedes\n8.3–9.8 seconds:\nReturn to the dark stage\nThe same artwork expands dramatically toward the camera, becoming oversized and cropped by the rounded stage\nRestore the player at the bottom\nUse controlled motion blur during the fastest part of the zoom\n\n9.8–11.2 seconds:\nThe artwork clears into a centered typographic statement:\n“Find your”\n“rhythm”\nUse white for the first line and green for the second\nThe player remains visible and stable beneath it\n11.2–12.5 seconds:\nShow “Made for your every day”\nThree playlist sleeves enter with gentle perspective and small opposing tilts\nThey spread into six smaller sleeves across the stage\nSupporting line: “Your sound, always evolving”\n\n12.5–14.0 seconds:\nThe playlist layout transitions into four floating album covers\nInclude the iridescent hero artwork\nUse restrained rotation, perspective, depth ordering, and overlap\nKeep their movement coordinated rather than randomly floating\n14.0–15.2 seconds:\nThe covers converge toward the center and fold around a green Spotify icon\nThe artwork withdraws as the icon becomes the focal point\nFade the player away\nThe Spotify icon must emerge from the same central position as the converging covers\n15.2–18.0 seconds:\nThe icon moves slightly left and settles beside a large white “Spotify” wordmark\nKeep the icon and letters separated throughout the movement\nReveal:\n“Discover new music”\n“every day”\nThe first line is white; the second is green\nHold the finished composition cleanly through the end\n</timeline>\n<persistent_player>\nFor most of the middle sequence, keep one narrow rounded player bar near the bottom of the inner stage\nInclude:\nSmall hero-art thumbnail\n“Glass Tides” and “AURA”\nPlay and skip controls\nA thin progress track\nA small volume icon\nSubdued dark translucent styling with a fine border\nThis recurring player connects the changing shots\nIt must remain visually secondary to the artwork\n</persistent_player>\n\n<motion_quality>\nMatch the energy of a tightly edited premium product film\nMost visual ideas last approximately one second, but transitions remain smooth\nUse continuous acceleration and deceleration\nFavor critically damped springs or carefully tuned smooth easing\nNo repeated bouncing or large elastic overshoots\nPreserve the hero artwork’s identity and position relationships through search, album detail, brand tile, and zoom\nUse match-position transitions, coordinated scaling, masked reveals, and perspective\nOutgoing titles must disappear before incoming titles occupy the same space\nAvoid overlapping text, sudden camera resets, long blank intervals, and arbitrary full-frame crossfades\nClip every oversized cover and camera move cleanly to the rounded stage\nNo particles, shockwave rings, lens flares, camera shake, or unrelated stock footage\n</motion_quality>\n\n<audio> Create or select commercially usable electronic music around 120 BPM Use a clean pulse, warm bass, restrained melodic elements, and subtle transition accents Align important entrances, selections, zooms, and the logo reveal with musical events Keep effects quieter than the music No voiceover Do not use copyrighted commercial tracks without permission </audio>\n<implementation_and_validation>\nBuild a deterministic animation driven by absolute time through an async window. seek(t) function\nEvery transform, opacity, mask, and UI state must be reproducible when seeking frames in any order\nDo not depend on live timers, accumulated physics, or CSS transition state during export\n\nRender true 60 fps with spatial antialiasing\nUse 3–5 temporal subframe samples per output frame for restrained motion blur\nKeep stationary text and artwork sharp\nInspect contact sheets and moving playback\nCheck the fast heading changes, artwork handoffs, zoom, cover convergence, and final wordmark spacing\nVerify evenly spaced frame timestamps and the full 18-second duration\nFix visual defects before delivering the final MP4 and editable source\n</implementation_and_validation>",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/brainextends-606193/original.f7353b2aa2.webp"
+    },
+    {
+      "slug": "pankajkumar-dev-718609",
+      "title": "create a motion design video of a poster breaking out of its own…",
+      "author": "pankajkumar_dev",
+      "postUrl": "https://x.com/pankajkumar_dev/status/2103502614134718609",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "create a motion design video of a poster breaking out of its own frame.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/pankajkumar-dev-718609/original.4dd61f6a13.webp"
+    },
+    {
+      "slug": "nolkeeg-635633",
+      "title": "Please do not reference any previous memories or skills.",
+      "author": "nolkeeg",
+      "postUrl": "https://x.com/nolkeeg/status/2103841917603635633",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "particles"
+      ],
+      "prompt": "Please do not reference any previous memories or skills. I've been seeing all of these motion graphics examples on X of people making cool videos with opus 5.5. So - I want you to just show off for me. You pick the design style, the look, subject etc. I just want to be extremely impressed by the motion graphic video that you create. I want you to destroy GPT 6 when it comes to motion graphics video - because astra just wants to give me a stupid glorified powerpoint presentation.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/nolkeeg-635633/original.8a27593d3a.webp"
+    },
+    {
+      "slug": "1littlecoder-378066",
+      "title": "create a 30 second ad for Opus 5.5 inspired by Apple 1984 ad, iykyk!",
+      "author": "1littlecoder",
+      "postUrl": "https://x.com/1littlecoder/status/2103746736980378066",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "create a 30 second ad for Opus 5.5 inspired by Apple 1984 ad, iykyk! avoid the border text or frames!",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/1littlecoder-378066/original.bbf4b625ee.webp"
+    },
+    {
+      "slug": "ezshine-750731",
+      "title": "设计个动画，介绍本项目的各项特性，像是专业的产品介绍宣传片，最后要生成 16:9 的mp4 视频",
+      "author": "ezshine",
+      "postUrl": "https://x.com/ezshine/status/2103501705698750731",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg",
+        "gsap"
+      ],
+      "prompt": "设计个动画，介绍本项目的各项特性，像是专业的产品介绍宣传片，最后要生成 16:9 的mp4 视频",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ezshine-750731/original.c74c7581aa.webp"
+    },
+    {
+      "slug": "songkeys-384673",
+      "title": "Create a short origami / doodle-style animation showing humanity’s…",
+      "author": "songkeys",
+      "postUrl": "https://x.com/songkeys/status/2102743212922384673",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Create a short origami / doodle-style animation showing humanity’s development, progress, and civilization from birth to the present, and ultimately the hatching of AI. AI then gradually develops and advances, eventually hatching today’s Opus 5.5 (you). Style: doodly, cute, warm, strongly narrative, no spoken language (simple text is OK, but don’t use too much explanatory/narrative text, because I want different civilizations to be able to understand it), poetic, moving, high quality.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/songkeys-384673/original.dbb3fca63c.webp"
+    },
+    {
+      "slug": "jackfriks-338762",
+      "title": "can you help me use the pig assets on new branch of lovelee to…",
+      "author": "jackfriks",
+      "postUrl": "https://x.com/jackfriks/status/2103132260589338762",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg",
+        "gsap"
+      ],
+      "prompt": "can you help me use the pig assets on new branch of lovelee to make a 9:16 short story animation with sound effects about the pig sending his partner love notes in the mailbox and make it fun and good tease app at end?",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/jackfriks-338762/original.1704154ebe.webp"
+    },
+    {
+      "slug": "viktoroddy-402509",
+      "title": "Create a launch video for MotionSites AI, just hit 1 million…",
+      "author": "viktoroddy",
+      "postUrl": "https://x.com/viktoroddy/status/2103802280617402509",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg",
+        "gsap",
+        "css"
+      ],
+      "prompt": "Create a launch video for MotionSites AI, just hit 1 million monthly visitors after 8 months after launch.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/viktoroddy-402509/original.31093e9638.webp"
+    },
+    {
+      "slug": "kloss-xyz-941143",
+      "title": "Use Python to generate a 9:16 chaotic brain rot video with…",
+      "author": "kloss_xyz",
+      "postUrl": "https://x.com/kloss_xyz/status/2103664956482941143",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "audio"
+      ],
+      "prompt": "Use Python to generate a 9:16 chaotic brain rot video with excellent motion + sound design and render it using ffmpeg. Put your own personal spin on it so it’s aligned with Anthropic’s new launch. Also fully express what it’s like to be a very creative LLM used by me every day from your POV to give it some extra personality.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/kloss-xyz-941143/original.c77fc2a47b.webp"
+    },
+    {
+      "slug": "monokern-832979",
+      "title": "make a dynamic 20-second motion graphics video that shows what an…",
+      "author": "monokern",
+      "postUrl": "https://x.com/monokern/status/2103563538828832979",
+      "category": "motion",
+      "tags": [
+        "shader",
+        "webgl",
+        "canvas"
+      ],
+      "prompt": "make a dynamic 20-second motion graphics video that shows what an incredible motion designer you are, psychedelic and hypnotic. make it feel like a showreel piece. go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/monokern-832979/original.a67fabae15.webp"
+    },
+    {
+      "slug": "zheke-622583",
+      "title": "Hello Opus 5.5 show me what an incredible motion designer you are.",
+      "author": "zheke",
+      "postUrl": "https://x.com/zheke/status/2103418664854622583",
+      "category": "motion",
+      "tags": [
+        "shader",
+        "webgl",
+        "canvas",
+        "particles"
+      ],
+      "prompt": "Hello Opus 5.5 show me what an incredible motion designer you are.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/zheke-622583/original.77013c3840.webp"
+    },
+    {
+      "slug": "dale-vaz-879074",
+      "title": "create a self contained aesthetically pleasing, breathtaking…",
+      "author": "dale_vaz",
+      "postUrl": "https://x.com/dale_vaz/status/2103290592679879074",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "create a self contained aesthetically pleasing, breathtaking animation of the Sahi Trading Terminal. it should start with a single dot on a black screen and then have multiple windows show up on the screen such as Charts, Positons , Option Chain, Watchlist. And zoom into and out at multiple scales. Finally the camera zooms out to make the desktop look like a point in space. And then it zooms back in to reveal a mobile screen in landscape mode with a chart in one half and an option chain in another. The video ends in Sjngle Screen Trading on SAHI\nuse javascript for it. be detailed and accurate. it should be visually stunning\n0:46",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/dale-vaz-879074/original.155c6e80d4.webp"
+    },
+    {
+      "slug": "chatgptastra-807540",
+      "title": "以动态设计师的高级审美，制作一段动态的15秒动态图形视频",
+      "author": "ChatGptAstra",
+      "postUrl": "https://x.com/ChatGptAstra/status/2103834787647807540",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "以动态设计师的高级审美，制作一段动态的15秒动态图形视频",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/chatgptastra-807540/original.e84909440e.webp"
+    },
+    {
+      "slug": "majorbaguette-834228",
+      "title": "make a presentation video for Brieform, 30 seconds long",
+      "author": "MajorBaguette",
+      "postUrl": "https://x.com/MajorBaguette/status/2103849602826834228",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "make a presentation video for Brieform, 30 seconds long",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/majorbaguette-834228/original.b0e3fa0a59.webp"
+    },
+    {
+      "slug": "miskinho-956105",
+      "title": "make 1 dynamic 15-second motion graphics video that shows what an…",
+      "author": "miskinho_",
+      "postUrl": "https://x.com/miskinho_/status/2103847584531956105",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "make  1 dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for Quetzal. go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/miskinho-956105/original.9177868dec.webp"
+    },
+    {
+      "slug": "felipemoller-936736",
+      "title": "Use apenas: JavaScript, Playwright e FFmpeg.",
+      "author": "felipemoller",
+      "postUrl": "https://x.com/felipemoller/status/2103846311149936736",
+      "category": "motion",
+      "tags": [
+        "threejs",
+        "svg",
+        "gsap"
+      ],
+      "prompt": "Use apenas: JavaScript, Playwright e FFmpeg. Faça um vídeo moderno, elegante e impactante para meu produto (https://lp.meuorbe.com.br). Quero que simule os gastos em estabelecimentos do dia a dia, como mercado, posto de gasolina e restaurante. \n\nFaça no formato 9:16.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/felipemoller-936736/original.f7148272e5.webp"
+    },
+    {
+      "slug": "ho-ba-761062",
+      "title": "Make a dynamic 30-second motion graphics video that shows what an…",
+      "author": "HO_BA",
+      "postUrl": "https://x.com/HO_BA/status/2103845264649761062",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Make a dynamic 30-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out.  Make it a video to introduce \nhttps://\nmdfor.dev Use actual product screenshot/logo/assets Must have music and motion must match the music  Do it like a real professional production video, not like a demo or prototype. Add more animation and motion design; avoid using screenshots as raw; instead, break them down into components/icons so we can animate those too. Make the motions more juicy. Use the best motion design techniques you can.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ho-ba-761062/original.edf406f8ac.webp"
+    },
+    {
+      "slug": "howdevelop-733090",
+      "title": "Create and render a 15-second motion graphics video introducing…",
+      "author": "HowDevelop",
+      "postUrl": "https://x.com/HowDevelop/status/2103840883812733090",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Create and render a 15-second motion graphics video introducing TanStack AI. Make it feel like a premium            \n  developer-tool launch film produced by Studio1: fast, precise, visually surprising, and polished enough to open a   \n  keynote or lead a social campaign.                                                                                  \n                                                                                                                      \n  Use the TanStack AI feature details below as the source of truth. Studio1 is presenting the film; do not imply      \n  Studio1 built TanStack AI.                                                                                          \n                                                                                                                      \n  Format and deliverables                                                                                             \n  - 1920×1080, 30 fps, exactly 15 seconds; keep important content within a 9:16-safe central area.                    \n  - Deliver the rendered MP4 and the editable project/source. Use Remotion or another code-based motion graphics      \n  workflow if available.                                                                                              \n  - Use real, editable typography and vector-style graphics. Do not rely on AI-generated text inside images.          \n  - Add an original electronic sound design: a restrained opening pulse, tightly synchronized transition hits, rising \n  - Add an original electronic sound design: a restrained opening pulse, tightly synchronized transition hits, rising \n  momentum, and a satisfying final resolve. The story must also work muted.                                           \n                                                                                                                      \n  Visual direction                                                                                                    \n  Dark graphite canvas; luminous gradients and controlled flashes inspired by TanStack’s identity. Crisp typography,  \n  kinetic code, layered interface fragments, streaming data, branching paths, and smooth camera moves with convincing \n  depth. High contrast and immaculate spacing. Every transition should visually demonstrate a feature, rather than    \n  simply replace one title card with another. Keep all on-screen wording brief and legible. Avoid generic stock       \n  footage, spinning logos, fake dashboards, excessive glitch effects, and tiny code nobody can read.                  \n                                                                                                                      \n  Exact 15-second sequence                                                                                            \n  - 0:00–0:02 — Hook: A single prompt cursor blinks. It sends one signal that expands into a network of               \n  possibilities. On-screen: “What can one AI API become?”                                                             \n  - 0:02–0:04 — Core and providers: The signal resolves into chat(); provider nodes connect and swap rapidly without  \n  breaking the central flow. On-screen: “chat() · 24 providers”                                                       \n  - 0:04–0:06.5 — Multimodal: One continuous stream transforms into text, waveform, image frame, and video timeline.  \n  On-screen: “One pattern. Every modality.”                                                                           \n  - 0:06.5–0:09 — Agents and tools: The stream branches into sandboxed agent runs, then reaches external tools        \n  through MCP. Show distinct runs progressing in parallel. On-screen: “Agents · Sandboxes · MCP”                      \n  - 0:09–0:11.5 — Reliability: An interrupted stream freezes, reconnects, and resumes from the same point; a clean    \n  type-check confirmation snaps into place. On-screen: “Persistent. Durable. Type-safe.”                              \n  - 0:11.5–0:15 — Reveal: All paths converge into a bold final composition: “TanStack AI” followed by “Build what’s   \n  next.” Add a small “A Studio1 film” credit, visually subordinate to TanStack AI. Hold the final frame long enough   \n  to read it.                                                                                                         \n                                                                                                                      \n  Accuracy guardrails                                                                                                 \n  The supplied article says TanStack AI is in the release candidate phase, supports 24 providers, uses AG-UI, and     \n  offers composable chat(), media generation, sandbox and agent-harness primitives, MCP, type safety, persistence,    \n  and resumable streams. Do not call it a stable v1 release. Do not present planned orchestration features as already \n  shipped.                                                                                                            \n                                                                                                                      \n  Make the video, inspect the rendered result, and fix any clipped text, weak transitions, mistimed beats, or         \n  unreadable frames before delivering it. The goal is a memorable showreel, not a slideshow of feature bullets.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/howdevelop-733090/original.c156b8a720.webp"
+    },
+    {
+      "slug": "miaai-lab-774895",
+      "title": "Build me something when people see it, they will say \"Wow\".",
+      "author": "MiaAI_lab",
+      "postUrl": "https://x.com/MiaAI_lab/status/2103837519615774895",
+      "category": "motion",
+      "tags": [
+        "shader",
+        "webgl",
+        "canvas"
+      ],
+      "prompt": "Build me something when people see it, they will say \"Wow\". Must be immersive, when people see it, they will be stunned by what they see.\n\nThis can be a video, or anything else you can think of.\n\nBe creative. Go wild. Dig deep.\n\nNo AI slop. Something unique, think outside of the box. Think big. Think amazing. Something no other model done before.\n\nBe proud. Show your best. Don't disappoint.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/miaai-lab-774895/original.fad5a90e2f.webp"
+    },
+    {
+      "slug": "marklaunches-041046",
+      "title": "build me an incredible video for my app.",
+      "author": "marklaunches",
+      "postUrl": "https://x.com/marklaunches/status/2103811146411041046",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg"
+      ],
+      "prompt": "build me an incredible video for my app. make it emotional.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/marklaunches-041046/original.5eec9c39da.webp"
+    },
+    {
+      "slug": "kmasiff-549880",
+      "title": "make a dynamic 20-second motion graphics video that shows what an…",
+      "author": "KmAsiff",
+      "postUrl": "https://x.com/KmAsiff/status/2103810247131549880",
+      "category": "motion",
+      "tags": [
+        "svg"
+      ],
+      "prompt": "make a dynamic 20-second motion graphics video that shows what an incredible our email verify tool is, put all the use case you can imagine. go all out'\ni want you to make it really modern and saas style. inspiration is yc videos and claude social videos",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/kmasiff-549880/original.cedac90f16.webp"
+    },
+    {
+      "slug": "triglyceee-161719",
+      "title": "réalise une vidéo résumant la vie politique au Maroc depuis…",
+      "author": "TrigLyceee",
+      "postUrl": "https://x.com/TrigLyceee/status/2103804459986161719",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "css"
+      ],
+      "prompt": "réalise une vidéo résumant la vie politique au Maroc depuis l’indépendance",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/triglyceee-161719/original.cb9a4b70ca.webp"
+    },
+    {
+      "slug": "mounnna-497266",
+      "title": "Create a motion design video of a slow-reveal transition.",
+      "author": "Mounnna",
+      "postUrl": "https://x.com/Mounnna/status/2103802871934497266",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Create a motion design video of a slow-reveal transition. Draw the logo as a wireframe first, then fly in faceted low-poly shards one by one until they assemble the logo. Finish by bringing in the app icon background and typing out the brand name.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/mounnna-497266/original.ce992e530a.webp"
+    },
+    {
+      "slug": "johnsavage-ai-427263",
+      "title": "use this image only as a style/vibe refference image and create a…",
+      "author": "johnsavage_ai",
+      "postUrl": "https://x.com/johnsavage_ai/status/2103792769982427263",
+      "category": "motion",
+      "tags": [
+        "threejs",
+        "shader",
+        "canvas"
+      ],
+      "prompt": "use this image only as a style/vibe refference image and create a Opus 5.5 launch video (20 sec long) add film grain and CRT effect, make it mesmerizing, and show off your skills as a motion designer for a retro/futuristic style launch video 16:9",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/johnsavage-ai-427263/original.d2b14d5754.webp"
+    },
+    {
+      "slug": "rammanq-034553",
+      "title": "Make a dynamic motion graphics video that shows what an incredible…",
+      "author": "rammanq",
+      "postUrl": "https://x.com/rammanq/status/2103788796022034553",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "Make a dynamic motion graphics video that shows what an incredible platform AllInvestView is. Go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/rammanq-034553/original.80d3f7e5fd.webp"
+    },
+    {
+      "slug": "ratheejaisal-154698",
+      "title": "build me a beautiful launch video 20 seconds or under that shows…",
+      "author": "RatheeJaisal",
+      "postUrl": "https://x.com/RatheeJaisal/status/2103774864742154698",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg"
+      ],
+      "prompt": "build me a beautiful launch video 20 seconds or under that shows all our key features, make it fast paced and fit our brand",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ratheejaisal-154698/original.506783e480.webp"
+    },
+    {
+      "slug": "wani-shola-459278",
+      "title": "Make a showreel-style motion graphics video for my portfolio…",
+      "author": "wani_shola",
+      "postUrl": "https://x.com/wani_shola/status/2103769906638459278",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "Make a showreel-style motion graphics video for my portfolio website, \nhttp://\nsholajegede.com, using Remotion. It should show what I do as a developer relations engineer, like a showreel for my résumé.\n\n- Use as much of the real website as possible: capture the pages and sections in a browser (home, Ask, package pages, Hire, mobile view, dark mode) and animate them inside browser and phone frames.\n- Show the site's chat answering real questions about my work, with the questions and answers large and bold. Use only facts and numbers that are on the site.\n- Follow premium brand rules: three colours and the site's own fonts, one idea per shot, key objects centred, space to breathe, eased motion only, smooth transitions instead of hard cuts, and a rhythm that speeds up and slows down with the story.\n- Add music at about 120 BPM (elite, kinetic, sophisticated) and cut every scene on the beat. No extra sound effects.\n- 1920×1080, about 90 to 100 seconds, ending on the website and my contact email.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/wani-shola-459278/original.ffed3815a3.webp"
+    },
+    {
+      "slug": "robvjourney-237474",
+      "title": "Can you make a 15-second motion graphic video of…",
+      "author": "robvjourney",
+      "postUrl": "https://x.com/robvjourney/status/2103768390322237474",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg"
+      ],
+      "prompt": "Can you make a 15-second motion graphic video of https://nohandslabs.com? Go ALL OUT and make the most badass video you possibly can use everything you've got.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/robvjourney-237474/original.c15447f680.webp"
+    },
+    {
+      "slug": "lester-tyy-480587",
+      "title": "Study how this https://experiments.cloudjoi.com works and use…",
+      "author": "lester_tyy",
+      "postUrl": "https://x.com/lester_tyy/status/2103733819568480587",
+      "category": "motion",
+      "tags": [
+        "svg"
+      ],
+      "prompt": "Study how this https://experiments.cloudjoi.com works and use Remotion to make a product showcase video.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/lester-tyy-480587/original.b80fa83043.webp"
+    },
+    {
+      "slug": "souravbhar871-477361",
+      "title": "make a dynamic 10-second motion graphics video that shows who are…",
+      "author": "souravbhar871",
+      "postUrl": "https://x.com/souravbhar871/status/2103711849703477361",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "make a dynamic 10-second motion graphics video that shows who are you as Opus 5.5 - be as creative and dynamic as possible. Avoid the frames and texts on the corners which are typical ai made giveaways!",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/souravbhar871-477361/original.b33abc19ad.webp"
+    },
+    {
+      "slug": "doubleunplussed-181894",
+      "title": "I'd like you to make a music video in a similar style to this one:…",
+      "author": "doubleunplussed",
+      "postUrl": "https://x.com/doubleunplussed/status/2103697580421181894",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "I'd like you to make a music video in a similar style to this one:\n\nhttps://github.com/JohnHeibel/PDoomVideo\n\nTo this song:\n\nhttps://youtu.be/cobZuBii0Z0?si=ada6wxomeJbo-LRl\n\nDon't feel the need to represent everything in the lyrics literally - feel free to include relevant references to concepts, events, and lore in the video, even if obscure (especially if obscure). E.g. when the lyrics say \"when they say they're just predicting tokens...\", you might depict a \"stochastic parrot\". That one's not particularly obscure but is the kind of thing I mean. Instead of depicting like, literally predicting tokens (though you might do that too. Use your judgement! The video should be fun to watch for someone well steeped in AI and AI safety lore and discourse, and who Wille wcognise relevant pop culture and literary or historical references)\n\nI don't know how this ultimately results in a video file - I know the linked repo animates a video with JavaScript or something - but I ultimately want a rendered video file.\n\nFeel free to choose your tools, be creative, and exercise your own taste.\n\nThis repo \"fdsgdg\" appears to be have been accidentally created, but it's empty and we can use it for this, I can rename it afterwards.\n\nAlso, clip the final two beats from the audio.rught at the end, after \"then why does it talk back\" they are after the song has finished and sound bad.\n\nCredit the song to Suno and whatever Claude Opus model was the latest at the time of the YouTube upload, as prompted by Andy Masely (Andy printed Claude to write the lyrics, and Suno for the music), and credit the video to yourself.\n\nAnd have fun!\n\n----\n\nA style change - don't make Dr. Null's mouth wobble with the lyrics as if he's singing, it doesn't\n  actually look like he's singing, just that the curcle of his mouth is jittery. Best to just not\n  make him be singing. Make him just have appropriate expressions for the scenes, and not be singing\n  the song.\n\n----\n\nDr. Null's arms look a bit unnatural in many scenes - I think he's supposed to be holding\n  his hand on his face in shock or something, but it looks like it is a mistake. Can you make it look\n  more natural? If you do so and like the result, re-render.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/doubleunplussed-181894/original.82018f5fb9.webp"
+    },
+    {
+      "slug": "bizibeast-505124",
+      "title": "Research http:// Bento.surf.",
+      "author": "bizibeast",
+      "postUrl": "https://x.com/bizibeast/status/2103696876130505124",
+      "category": "motion",
+      "tags": [
+        "svg",
+        "gsap",
+        "css"
+      ],
+      "prompt": "Research \nhttp://\nBento.surf. Make a dynamic 40-second motion graphics video on \nhttp://\nBento.surf that shows what an incredible motion designer you are. like it's your showreel - Go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/bizibeast-505124/original.db164d70bd.webp"
+    },
+    {
+      "slug": "groundcontrol-230877",
+      "title": "All right, this is an empty repo.",
+      "author": "GroundControl",
+      "postUrl": "https://x.com/GroundControl/status/2103678647777230877",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "audio"
+      ],
+      "prompt": "All right, this is an empty repo. Make me a 3-minute animated visualization using JavaScript, or you can do it in TypeScript if you want, about Japan's hot weather in 2026. Pull some online data to see why it was hot and how it compares to other years. I really want the animation to be visually appealing. I wanted to use a hand-drawn pencil style with a little bit of tasteful chromatic aberration. And maybe a bit of a pastiche look but it's supposed to look really, really cool. Also, use a JavaScript synthesizer to make a melody for this visualization that goes along with the theme.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/groundcontrol-230877/original.360975f3b3.webp"
+    },
+    {
+      "slug": "ceowinkz-683602",
+      "title": "make a dynamic 15 second motion graphics video pitching my Amazon…",
+      "author": "ceowinkz",
+      "postUrl": "https://x.com/ceowinkz/status/2103647124126683602",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg"
+      ],
+      "prompt": "make a dynamic 15 second motion graphics video pitching my Amazon wholesale company, Winkz Enterprises, to a brand. show why they should let us sell their products. go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ceowinkz-683602/original.7107053c99.webp"
+    },
+    {
+      "slug": "xanderwow-a-597063",
+      "title": "Create a 1-minute video featuring a fight between Dario and Sam.",
+      "author": "Xanderwow_A",
+      "postUrl": "https://x.com/Xanderwow_A/status/2103637769012597063",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Create a 1-minute video featuring a fight between Dario and Sam. It needs plot, explosive moments, to be hilarious and sufficiently abstract, with no limits on genre or art style—do what you're best at. Must have a clear winner between the two.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/xanderwow-a-597063/original.4ed4c9a304.webp"
+    },
+    {
+      "slug": "iammxfschr-955831",
+      "title": "nice.",
+      "author": "iamMXFSCHR",
+      "postUrl": "https://x.com/iamMXFSCHR/status/2103619221296955831",
+      "category": "motion",
+      "tags": [
+        "gsap"
+      ],
+      "prompt": "nice. wir brauchen ein launch video für den release. kannst du das machen? so a la anthropic like? hab da was gelesen und der prompt war \"\"make a modern slick and punchy video for a modern startup that works on inference\"\n\"\"\"\n\n\"\"\"\nlos, überrasch mich! hauptsache es geht viral\n\"\"\"\n\n\"\"\"\nja wo ist das video? i sehe nur eine .cinfig datei was als video abspielbar ist\n\"\"\"\n\n\"\"\"\nkönnen wir da noch eine trendige musik hinterlegen?\n\"\"\"",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/iammxfschr-955831/original.1500ad9b7c.webp"
+    },
+    {
+      "slug": "sachaarbonel-673648",
+      "title": "Create a professional product launch video with motion graphics.",
+      "author": "sachaarbonel",
+      "postUrl": "https://x.com/sachaarbonel/status/2103614797501673648",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg",
+        "gsap"
+      ],
+      "prompt": "Create a professional product launch video with motion graphics. You have access to the designs in pen\n\nFollow-up:\nIt is better, but can you choose a royalty-free song online? You are clearly not a good song maker. Also, I would not hire you or pay you for this as a motion designer. This is not a professional-looking video. Also, it is a bit too fast and bumpy",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/sachaarbonel-673648/original.b9dd794707.webp"
+    },
+    {
+      "slug": "manuelogomigo-052364",
+      "title": "make a dynamic 15-second motion graphics video that shows what an…",
+      "author": "manuelogomigo",
+      "postUrl": "https://x.com/manuelogomigo/status/2103614667038052364",
+      "category": "motion",
+      "tags": [
+        "canvas",
+        "svg"
+      ],
+      "prompt": "make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a flowdrive. go all out.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/manuelogomigo-052364/original.83bcca4a5b.webp"
+    },
+    {
+      "slug": "chrisjdimarco-808196",
+      "title": "make a dynamic 60-second motion graphics video that shows what an…",
+      "author": "chrisjdimarco",
+      "postUrl": "https://x.com/chrisjdimarco/status/2103606498928808196",
+      "category": "motion",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "make a dynamic 60-second motion graphics video that shows what an incredible motion designer you are, like it's your showreel for a résumé. go all out. and make the theme and content be about the importance of an informed public in a democracy, the importance of not having corrupted officials and greedy corporations, we need to remember what adam smith said about responsible capitalism or whatever (you can rewrite all of what im saying to sound so much smarter and better) and why facsism and croney capitalism can always reer its ugly head if we aren’t vigilant and always remember the important threats to prosperity and freedom which is the ruling classes need for more control, power and consolidation at the expense of others because they believe they know better.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/chrisjdimarco-808196/original.377f237694.webp"
+    },
+    {
+      "slug": "madhav-xo-524440",
+      "title": "make a 10 sec video on whatever you know about me",
+      "author": "Madhav_XO",
+      "postUrl": "https://x.com/Madhav_XO/status/2103605007396524440",
+      "category": "motion",
+      "tags": [
+        "threejs",
+        "shader",
+        "canvas"
+      ],
+      "prompt": "make a 10 sec video on whatever you know about me",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/madhav-xo-524440/original.7ed7b09262.webp"
+    },
+    {
+      "slug": "ror-fly-880547",
+      "title": "We're going to try a little test.",
+      "author": "Ror_Fly",
+      "postUrl": "https://x.com/Ror_Fly/status/2102853258582880547",
+      "category": "explainer",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "We're going to try a little test. Do you think you could render a recipe motion graphic animation using javascript or html (w/e you think will produce the best) to show the full recipe from start to finish (empty glass to completed cocktail) - Explainer video style - Showing the recipe ingreidents + measurements as they're going into the cup. Should be a 30s video.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ror-fly-880547/original.59f728b077.webp"
+    },
+    {
+      "slug": "deedydas-252537",
+      "title": "make a modern slick and punchy video for a modern startup that…",
+      "author": "deedydas",
+      "postUrl": "https://x.com/deedydas/status/2102787937482252537",
+      "category": "explainer",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "make a modern slick and punchy video for a modern startup that works on inference",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/deedydas-252537/original.8d653fb34b.webp"
+    },
+    {
+      "slug": "sudo-kiran-335993",
+      "title": "create best motion graphics explainer of the (your product) with…",
+      "author": "sudo_kiran",
+      "postUrl": "https://x.com/sudo_kiran/status/2103761658745335993",
+      "category": "explainer",
+      "tags": [
+        "canvas",
+        "svg",
+        "gsap",
+        "css"
+      ],
+      "prompt": "create best motion graphics explainer of the (your product) with very good script and good design colors and good music make sure the video should be incredible and people should feels like watch it many times.. it has to be in 30 seconds good and very intresting, it has to be best of the best of the best of the best video\n(product link)",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/sudo-kiran-335993/original.c03cff47d2.webp"
+    },
+    {
+      "slug": "0xvalure-331584",
+      "title": "Make this PayBox logo into a reel.",
+      "author": "0xValure",
+      "postUrl": "https://x.com/0xValure/status/2103603025579331584",
+      "category": "explainer",
+      "tags": [
+        "threejs",
+        "canvas"
+      ],
+      "prompt": "Make this PayBox logo into a reel. Pretend you are a world-class motion designer. Make a 10-second dynamic video like the reference",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/0xvalure-331584/original.241313ccf0.webp"
+    },
+    {
+      "slug": "verbove-268381",
+      "title": "<inputs> Ask me for: • my product + URL • 8–12 UI states that tell…",
+      "author": "verbove",
+      "postUrl": "https://x.com/verbove/status/2103483957266268381",
+      "category": "explainer",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "<inputs> \nAsk me for: \n• my product + URL \n• 8–12 UI states that tell its story \n• the real data shown in each state \n• brand colors + fonts + accent color \n• required formats (1:1, 16:9, 9:16) \n</inputs>\n\n<rules> \nOne HTML file. One canvas\nOne draw(t) function\n\nNo CSS transitions\nNo timers\nNo state carried between frames\n\nOne shape, never cut\n\nEvery state is the same element changing size, radius and color while the content swaps\n\nA cursor drives the sequence with real clicks, typing and one drag\n\nReal UI. Real data. No placeholders.\n\n</rules>\n<structure> \n120 BPM grid\n\nSomething happens on every bea\n\nlogo → button → handle field → “is this you?” → loader → pin → globe filling with users → matches → tabs → RSVP → search → logo\n\n</structure>\n\n<motion> \nClosed-form springs everywhere with only a tiny overshoot.\n\nIf a value changes target multiple times, sum one spring per change\n\nContent enters after its container starts morphing and leaves before the next morph so text never overlaps\n\nUse a short blur on transitions\n\nNever fade black directly into the accent color. Move an accent element between states instead\n\nMake tab indicators stretch by putting each edge on a different spring\n\nZoom the camera so every state fills the frame\n\nMake the last frame equal the first so the whole thing loops\n</motion>\n\n<export> \nFirst render one frame per beat as a contact sheet\n\nFix anything cramped or broken\n\nThen render every frame in headless Chrome at 60fps, averaging 6 subframes for motion blur\n\nPipe into ffmpeg:\nH.264 + yuv420p\n\nExport all aspect ratios in parallel\n</export>\n\nmotion design is becoming a prompt",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/verbove-268381/original.48c597b63b.webp"
+    },
+    {
+      "slug": "ajith-io-562538",
+      "title": "Make a dynamic 40-second motion graphics video on Distilbook that…",
+      "author": "ajith_io",
+      "postUrl": "https://x.com/ajith_io/status/2103800569584562538",
+      "category": "explainer",
+      "tags": [
+        "threejs",
+        "shader",
+        "canvas"
+      ],
+      "prompt": "Make a dynamic 40-second motion graphics video on Distilbook that shows what an incredible motion designer you are, like it's your showreel - go all out. Use the Oppenheimer theme music as inspiration, but compose it yourself.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ajith-io-562538/original.1a7582c547.webp"
+    },
+    {
+      "slug": "linearuncle-971663",
+      "title": "请用Manim给我制作一个导数概念学习的视频，要求通俗易懂，并且有例子，引人思考。配音使用edge-tts",
+      "author": "LinearUncle",
+      "postUrl": "https://x.com/LinearUncle/status/2103128559174971663",
+      "category": "explainer",
+      "tags": [
+        "svg",
+        "audio"
+      ],
+      "prompt": "请用Manim给我制作一个导数概念学习的视频，要求通俗易懂，并且有例子，引人思考。配音使用edge-tts",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/linearuncle-971663/original.090384a0ec.webp"
+    },
+    {
+      "slug": "alex-prompter-997524",
+      "title": "Adopt the role of an expert motion designer.",
+      "author": "alex_prompter",
+      "postUrl": "https://x.com/alex_prompter/status/2103499977632997524",
+      "category": "explainer",
+      "tags": [
+        "svg",
+        "gsap"
+      ],
+      "prompt": "Adopt the role of an expert motion designer. Build a 30-second animated explainer for my business as a single HTML page. 5 scenes. The customer's problem, what I do, how it works in 3 steps, one proof point, and my name at the end. Bold text, smooth transitions, my brand colours. My business [DESCRIBE WHAT YOU SELL, WHO IT'S FOR AND YOUR COLOURS]",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/alex-prompter-997524/original.16e8d0a42e.webp"
+    },
+    {
+      "slug": "emollick-019567",
+      "title": "A video explaining recursion, where every explanation about…",
+      "author": "emollick",
+      "postUrl": "https://x.com/emollick/status/2103688362960019567",
+      "category": "explainer",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "A video explaining recursion, where every explanation about recursion has a radically different video style, make this self-referential & clever & fast moving.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/emollick-019567/original.70fbf894e4.webp"
+    },
+    {
+      "slug": "kloss-xyz-067876",
+      "title": "make a video highlighting key moments in the history of AI.",
+      "author": "kloss_xyz",
+      "postUrl": "https://x.com/kloss_xyz/status/2103652674336067876",
+      "category": "explainer",
+      "tags": [
+        "canvas",
+        "svg",
+        "css"
+      ],
+      "prompt": "make a video highlighting key moments in the history of AI.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/kloss-xyz-067876/original.ebb20ee088.webp"
+    },
+    {
+      "slug": "henkvaness-975279",
+      "title": "make educational video out of article.",
+      "author": "henkvaness",
+      "postUrl": "https://x.com/henkvaness/status/2103801351993975279",
+      "category": "explainer",
+      "tags": [
+        "svg"
+      ],
+      "prompt": "make educational video out of article.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/henkvaness-975279/original.b7fb5dee11.webp"
+    },
+    {
+      "slug": "amitsingha89-780553",
+      "title": "Make a professional explainer video for https://anuprerna.com for…",
+      "author": "AmitSingha89",
+      "postUrl": "https://x.com/AmitSingha89/status/2103737604277780553",
+      "category": "explainer",
+      "tags": [
+        "svg"
+      ],
+      "prompt": "Make a professional explainer video for https://anuprerna.com for a first-time visitor.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/amitsingha89-780553/original.9c8fbec40d.webp"
+    },
+    {
+      "slug": "tak3sh8-441895",
+      "title": "Do a quick hand-drawn whiteboard animations explaining what is…",
+      "author": "tak3sh8",
+      "postUrl": "https://x.com/tak3sh8/status/2103667481139441895",
+      "category": "explainer",
+      "tags": [
+        "canvas",
+        "audio"
+      ],
+      "prompt": "Do a quick hand-drawn whiteboard animations explaining what is replica symmetry breaking in the SK model\n\nPrompt 2: build the mp4 version with narration",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/tak3sh8-441895/original.0b7263b2f1.webp"
+    },
+    {
+      "slug": "astrothewizard-618782",
+      "title": "I want you to make a 60-second, fully animated explainer video,…",
+      "author": "AstroTheWizard",
+      "postUrl": "https://x.com/AstroTheWizard/status/2103629247751618782",
+      "category": "explainer",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "I want you to make a 60-second, fully animated explainer video, end to end, completely on your own. I'm stepping away from my computer, so work autonomously until it's done. Don't stop to ask me questions; make the calls yourself and tell me what you decided at the end.\n\nTopic: the journey of photons \n\nStyle: whimsical, charming, storybook. Give the photon a personality. It should feel like a professional motion-design studio made it, not \"AI video\". The whole thing should be a pure JavaScript animation, rendered from code frame by frame. Don't use AI video generators for the visuals. I've seen the videos people are posting from Opus 5.5 (kinetic typography reels, continuous infinite zooms, data-driven explainers like The Pudding or 3Blue1Brown), and what makes them great is that they're code-rendered: crisp, precise, with a coherent design system and one strong formal idea per scene. Aim for that bar or above.\n\nMake it genuinely educational and accurate. Where you can, simulate the real thing: the random walk should be an actual random walk, not a drawing of one. Include real numbers (core temperature, distance, travel time, years inside the Sun) and be honest about uncertainty in the estimates. Use humor and visual gags to keep attention: onomatopoeia, little characters, callbacks. Put what was happening on Earth during those 100,000 years alongside the photon's timeline.\n\nDeliverable: 1920x1080 at 60fps, exactly 60 seconds, with:\n- A voiceover script you write yourself, voiced with the highest-quality text-to-speech model you can access\n- Burned-in captions, since most people watch on X with the sound off\n- An original music score that fits the whimsical tone and changes with each scene\n- Sound design synced exactly to the on-screen action (every bounce, pop, whoosh and ding)\n- A professional mix: music ducks under the voice, mastered to streaming loudness\n\nYou write the script, design the characters, pick the typography and palette, compose the music, and build the animation engine. Use any tools and resources you can find access to: open fonts, sample libraries, open-source models. Use whatever works.\n\nQuality is paramount. Build verification loops: render stills of every scene and review them critically, check transitions frame by frame, measure the audio mix numerically, fix what's weak and re-render. Don't hand me a first draft. Hand me something you'd put your name on. Also give me the source code so it's reproducible",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/astrothewizard-618782/original.0b4b294e7f.webp"
+    },
+    {
+      "slug": "sudo-kiran-254201",
+      "title": "make a dynamic 30-seconds motion graphic video about the…",
+      "author": "sudo_kiran",
+      "postUrl": "https://x.com/sudo_kiran/status/2103486573476254201",
+      "category": "explainer",
+      "tags": [
+        "canvas",
+        "svg",
+        "css"
+      ],
+      "prompt": "make a dynamic 30-seconds motion graphic video about the distilbook like a product explainer the video has to be very incredible\n(product url)",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/sudo-kiran-254201/original.478ab227d6.webp"
+    },
+    {
+      "slug": "sarut0bisasuke-069973",
+      "title": "Render a recipe motion graphic animation using JavaScript or HTML…",
+      "author": "Sarut0biSasuke",
+      "postUrl": "https://x.com/Sarut0biSasuke/status/2103418429248069973",
+      "category": "explainer",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "Render a recipe motion graphic animation using JavaScript or HTML (whatever you think will produce the best result) to show the full recipe for a White Russian from start to finish, empty glass to completed cocktail. Explainer video style, showing the ingredients and measurements as they go into the glass. It should be a 30s video.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/sarut0bisasuke-069973/original.7731d87533.webp"
+    },
+    {
+      "slug": "twoclipping-000267",
+      "title": "<inputs> Ask me for: the product name and a one-line promise, 3 to…",
+      "author": "twoclipping",
+      "postUrl": "https://x.com/twoclipping/status/2102554209166000267",
+      "category": "3d",
+      "tags": [
+        "svg",
+        "css"
+      ],
+      "prompt": "<inputs>\nAsk me for: the product name and a one-line promise, 3 to 5 UI moments to show, one accent color, 10 to 20 real vertical clips I own, and a royalty-free song with a clear drop (e.g. Mixkit, free for commercial use).\n</inputs>\n\n<direction>\nHigh-end minimal. One idea per shot, lots of empty space, one accent color, one clean sans (Geist or Inter) with tight tracking. Masked type reveals, match cuts, one smooth camera language. Real footage only, never placeholder cards. No full stops in on-screen text.\nBanned: shockwave rings, particle bursts, RGB split, camera shake, lens flares, neon glows, grid floors, flashing backgrounds, bouncy easing.\n</direction>\n\n<structure>\n10 bars at 120 BPM, 2 seconds each.\nBar 1: the hook lands word by word on the beats.\nBar 2: one hook word morphs into the product UI. A cursor types and clicks.\nThe drop: a circle opens out of the button into a dark scene.\nThen one move per bar: a wall of real clips with a scan line and 3 winners, the key output as big type, a 3D carousel of real videos with floor reflections and a motion-blurred whip onto one hero clip, the hero in a phone next to a panel that flips into results, big stats on push cuts, a 3-word ticker, a logo reveal, a fade to black.\n</structure>\n\n<build>\n1. One HTML file at 1920x1080. Every style is computed from time inside \nhttp://\nwindow.seek(t): no CSS animations, no timers, no state between frames.\n2. Real video: extract clips to 30fps JPEG sequences with ffmpeg and swap img sources per frame. seek awaits the image decodes.\n3. Analyze the song with numpy: tempo, beat grid, energy per bar, the drop. Calibrate the grid to the real kick hits. Every cut sits on a downbeat, every UI hit on a beat.\n4. Render with Playwright: 3 subframes per frame at t minus, at, and plus 1/240s, then blend with ffmpeg tmix for real motion blur at 60fps.\n5. Place each sound effect so its measured peak, not its file start, lands on the event. Keep the effects quiet under the music. Loudnorm to -14 LUFS.\n6. Probe 20 or more frames before the full render. Fix anything cluttered, overlapping or hard to read.\n</build>\n\n<gotchas>\nNever set opacity or filter on a preserve-3d element, because it flattens and both faces show. Fade its wrapper instead. Measure element positions at runtime for match cuts. Only use music and sound effects whose license allows commercial use.\n</gotchas>\n\n<start>\nAsk me for the inputs, then show me a storyboard with every timing on the beat grid before you write any code.\n</start>",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/twoclipping-000267/original.87cf7f8c74.webp"
+    },
+    {
+      "slug": "morse-369333",
+      "title": "<inputs> Ask me for: 8 to 12 UI states I want the shape to become…",
+      "author": "__morse",
+      "postUrl": "https://x.com/__morse/status/2103485566570369333",
+      "category": "3d",
+      "tags": [
+        "svg"
+      ],
+      "prompt": "<inputs>\nAsk me for: 8 to 12 UI states I want the shape to become (e.g. button, loader, player, slider, toggle, tabs, chart, command palette, toast), pure black and white or one accent color, and a royalty-free song around 120 BPM (e.g. Mixkit, free for commercial use).\n</inputs>\n\n<direction>\nDribbble-level UI motion. One shape, never cut: every state is the same element morphing its size, radius and color while its content swaps with a short blur. A cursor drives every change with real clicks and drags. Light warm-gray canvas, black and white components, one clean UI font (Geist). Springs everywhere, a tiny overshoot at most. The camera zooms so each state fills the frame. The last frame is the first frame, so it loops.\nBanned: bouncy easing, particle bursts, glows, gradients on UI chrome, mismatched icon strokes, dead time, anything that looks like a template.\n</direction>\n\n<structure>\n120 BPM, 7 bars, something happens on every beat.\nButton → loader → check → dynamic island → music player with a play/pause morph → scrub the progress bar → it becomes a volume slider that stretches when dragged past max → a toggle flips on the beat → the knob becomes a liquid tab indicator → the tabs open into a chart that draws itself, with a tooltip on hover → it collapses into ⌘K → type to filter → enter → toast → back to the button.\n</structure>\n\n<build>\n1. One HTML file, square 1440x1440. Every style is computed from time inside seek(t): no CSS transitions, no timers, no state carried between frames.\n2. Springs are closed-form step responses. A value that changes target many times is the sum of one spring per change, so it stays a pure function of time.\n3. The tab indicator's two edges ride different springs, so the leading edge stretches ahead of the trailing one. Same trick for the toggle knob.\n4. Drags are direct manipulation: while the cursor is held, the value is computed from its position. On release it springs back from wherever it was.\n5. Analyze the song with numpy for the beat grid and start on a downbeat. Place every UI sound by its measured peak.\n6. Render with Playwright: 4 subframes per frame, blended with ffmpeg tmix for motion blur at 60fps.\n7. Render one frame per beat before the full render. Fix anything off the grid, cramped or hard to read.\n</build>\n\n<gotchas>\nNever put will-change on anything the camera scales or the text renders blurry. Text that swaps inside a morphing container needs its own enter and exit timing or it overlaps. Make the last frame identical to the first, cursor position and speed included, or the loop stutters.\n</gotchas>\n\n<start>\nAsk me for the inputs, then show me the state list on the beat grid before you write any code.\n</start>",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/morse-369333/original.519a9f00ee.webp"
+    },
+    {
+      "slug": "lukasersil-726495",
+      "title": "Create a bold, dynamic 15-second motion graphics showreel that…",
+      "author": "lukasersil",
+      "postUrl": "https://x.com/lukasersil/status/2103742861971726495",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "shader",
+        "canvas",
+        "svg"
+      ],
+      "prompt": "Create a bold, dynamic 15-second motion graphics showreel that feels like the ultimate portfolio piece of an exceptionally talented motion designer. Showcase a wide range of advanced techniques: kinetic typography, smooth transitions, 2D and 3D animation, abstract geometry, fluid simulations, particles, distortion, creative masking, compositing, lighting, depth, and seamless camera movement. Keep the pacing fast, confident, and visually surprising, with every shot transitioning naturally into the next. Make it feel meticulously art-directed rather than like a random collection of effects. Push the creativity, polish, timing, and visual impact as far as possible. This should feel like the opening reel that gets a motion designer hired.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/lukasersil-726495/original.2886d94586.webp"
+    },
+    {
+      "slug": "bthreeagency-827092",
+      "title": "Using the linked Figma frame build a badge unlock screen.",
+      "author": "BThreeAgency",
+      "postUrl": "https://x.com/BThreeAgency/status/2103739079745827092",
+      "category": "3d",
+      "tags": [
+        "canvas",
+        "svg",
+        "css"
+      ],
+      "prompt": "Using the linked Figma frame build a badge unlock screen. Match the design exactly. Use the file's assets, lighting, type and layout and add only the motion. Animate the badge so it feels premium and celebratory. Build its scene and then celebrate with gold particles. Treat the badge as a solid 3D object that tilts toward the\ncursor following the rules of physics. Keep it fast and smooth, it should not be bouncy.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/bthreeagency-827092/original.353cb53c14.webp"
+    },
+    {
+      "slug": "alexalbert-274839",
+      "title": "Recreate Market Street, San Francisco as it stood on April 17,…",
+      "author": "alexalbert__",
+      "postUrl": "https://x.com/alexalbert__/status/2102466523164274839",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "shader",
+        "canvas"
+      ],
+      "prompt": "Recreate Market Street, San Francisco as it stood on April 17, 1906, the afternoon before the earthquake, in Blender.\n\nScope: the Ferry Building up Market to Fifth Street, including the Palace Hotel, the Call Building, the Chronicle Building, Lotta's Fountain and the Emporium.\n\nBefore modeling anything, build a source file from: the 1899-1905 Sanborn fire insurance maps (footprints, heights, materials, occupants), the Miles Brothers film \"A Trip Down Market Street\" (April 1906), period photographs from OpenSFHistory, the Library of Congress and the David Rumsey collection, and USGS topography. Record every building with footprint, height, facade material, occupant, and the source for each fact with a confidence level.\n\nBuild everything in Blender Python. No downloaded meshes, textures or HDRIs. Write reusable generators (Victorian commercial facade, mansard roof, bay windows, awnings, painted signage, gas and electric street lamps, cable car, horse-drawn wagon, early automobile) and assemble the street from the source file, so every building traces back to data.\n\nProvide a 10 second video up the street.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/alexalbert-274839/original.2d6735673d.webp"
+    },
+    {
+      "slug": "michaelzsguo-782312",
+      "title": "Make a 2-minute sand animation that tells the story of 250 years…",
+      "author": "Michaelzsguo",
+      "postUrl": "https://x.com/Michaelzsguo/status/2102592355165782312",
+      "category": "3d",
+      "tags": [
+        "shader",
+        "canvas"
+      ],
+      "prompt": "Make a 2-minute sand animation that tells the story of 250 years of U.S. history. Keep it lively, engaging, and tasteful. Add appropriate background music and sound design.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/michaelzsguo-782312/original.75c5c3fe7e.webp"
+    },
+    {
+      "slug": "twoclipping-496100",
+      "title": "<inputs> Ask me for: a one-word brand name for the wordmark (a…",
+      "author": "twoclipping",
+      "postUrl": "https://x.com/twoclipping/status/2103835273813496100",
+      "category": "3d",
+      "tags": [
+        "canvas"
+      ],
+      "prompt": "<inputs>\nAsk me for: a one-word brand name for the wordmark (a verb works best), 9 to 12 high-res photos, a royalty-free song around 120 BPM with a drop and a quiet breakdown (Mixkit, free for commercial use), and a free stock clip of a plain wall with moving plant shadows (Pexels).\n</inputs>\n\n<direction>\nAn Apple-keynote launch film, 2D only, one continuous take. Every scene is made out of the previous one: nothing fades, blurs or cuts. Objects change shape instead: text rises out of a mask line, icons pop from zero on a spring, bars draw across, pages push, and a black shape floods the whole frame and contracts into the next scene. Warm off-white canvas, black UI, iOS 26 liquid glass over the photos. Archivo (wdth 125, weight 800) for the wordmark, Geist for UI. A cursor drives every change with real clicks, drags and long-presses. The camera zooms screen-studio style so each moment fills the square, and the cursor scales with it.\nBanned: crossfades, blur-ins, brightness \"developing\", 3D flips, particles, glows, holds longer than 1s, anything that looks like a template.\n</direction>\n\n<structure>\n120 BPM, 54 beats, something happens on every beat.\nOpen: the wordmark squeezes into its own period like an accordion, the dot grows into a black pill, a label rises inside it. Click: six iris blades close over the label and snap open onto a photo. The circle becomes a square, shrinks, the grid unfolds from behind it like a paper map (center, plus, corners), reflows into a bento, and a click zooms into one tile, landing exactly on the drop.\nGlass: a glass word pops in letter by letter, melts into a droplet that stretches into a glass toolbar. The adjust icon turns it into a slider. Dragging relights the photo from day to golden hour (two aligned shots), and the knob turns into a glass lens while held. It lifts into a glass orb, the next photo opens inside it as a circle, and the orb expands into a lock screen: glass clock digits, date, and a home bar that stretches into a glass music player.\nStage: the lock screen pulls back into a phone (the bezel grows out of the screen edge). The Dynamic Island stretches like liquid, pinches off, flies over and grows into a Mac window that rolls up like a blind. Long-press the wallpaper, drag it onto a Safari tab, the page pushes in, drop it and it becomes the hero of a landing page. Scroll: the hero morphs into a framed print on a product card, with the mat and molding growing out of the photo's edge. Pick a frame color (it paints across) and a size, then the nav button flies down into \"Order print\".\nOrder: one black shape keeps morphing: Ordered ✓ → Printing % → On its way (a van on a route) → Delivered ✓.\nWall: the delivered circle floods the frame edge to edge, holds black for a beat, and contracts into the framed print hanging on the real wall footage. The same iris opens onto the print, closes again, the frame floods the screen and contracts into the pill → the dot → the letters spring back out, landing on the beat return. Last frame = first frame.\n</structure>\n\n<build>\n1. One HTML file, square 1440x1440. Every style is computed from time inside an async seek(t): no CSS transitions, no timers, no state between frames.\n2. Springs are closed-form step responses. A value with many targets is the sum of one spring per change, so it stays a pure function of time.\n3. Liquid glass: each glass element holds its own clone of the scene behind it, filtered with an SVG feImage displacement map (a rounded-rect distance field) through three feDisplacementMaps at slightly different scales for chromatic edges, plus a rim light. Glass letters: a canvas distance field per glyph gives the map, mask and highlights.\n4. Goo: blur + alpha threshold, then composite the source atop it so the glass stays sharp inside.\n5. Iris: 6 blades around a hexagonal aperture. Each blade is its two vertices, both edge extensions and the SHORT arc between them.\n6. Wordmark squeeze: every letter moves toward the dot by the same factor and its drawn width follows (narrow the wdth axis, scale the rest), so the letters stay touching.\n7. Footage: re-encode all-intra (ffmpeg -g 1), load it as a blob URL, await 'seeked' before drawing each frame.\n8. Sound: a downloaded SFX for every event (Mixkit), never synthesized, each placed by its measured peak. The song starts on a downbeat: the zoom lands on the drop, the wall sits in the breakdown, the wordmark returns with the beat. Loudnorm to -14 LUFS.\n9. Render with Playwright: 4 subframes per frame blended with ffmpeg tmix, 60fps. Check one frame per beat, then scan for single-frame pops (frame-difference spikes 3x their neighbours).\n</build>\n\n<gotchas>\nbackdrop-filter: url() misreads displacement maps in Chromium, so clone the scene instead. A flood must overscale past the corners and take about 0.3s, or half the screen changes in one frame. A child with visibility: visible shows through a hidden parent, so use inherit. Text that swaps inside a morphing shape needs its own mask. python http.server can't range-seek video, so use the blob URL.\n</gotchas>\n\n<start>\nAsk me for the inputs, then show me the beat map and 4 stills (open, glass, stage, wall) before you write the full film.\n</start>",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/twoclipping-496100/original.8f1c352eca.webp"
+    },
+    {
+      "slug": "axtonliu-290566",
+      "title": "每次一个新的模型出来呢，大家都让它去画 “鹈鹕骑自行车” 来判断这个模型的空间能力，基本上都是用 HTML、SVG…",
+      "author": "AxtonLiu",
+      "postUrl": "https://x.com/AxtonLiu/status/2103119648271290566",
+      "category": "3d",
+      "tags": [
+        "shader",
+        "webgl"
+      ],
+      "prompt": "每次一个新的模型出来呢，大家都让它去画 “鹈鹕骑自行车” 来判断这个模型的空间能力，基本上都是用 HTML、SVG 来画动画。当我实在看得都有审美疲劳了，我希望你能画一个最复杂、最精细、最精美的 “鹈鹕骑自行车”的动画视频，你可以用任何的技术，不用着急，画一天都可以。",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/axtonliu-290566/original.421b336345.webp"
+    },
+    {
+      "slug": "mdaman010-111079",
+      "title": "Show me what goes on inside an AI data centre.",
+      "author": "mdaman010",
+      "postUrl": "https://x.com/mdaman010/status/2103845689713111079",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "shader",
+        "svg"
+      ],
+      "prompt": "Show me what goes on inside an AI data centre.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/mdaman010-111079/original.b7ac5dc603.webp"
+    },
+    {
+      "slug": "buildfastwithai-597035",
+      "title": "Implement code to be able to navigate in a pagoda in 3D.",
+      "author": "BuildFastWithAI",
+      "postUrl": "https://x.com/BuildFastWithAI/status/2103483174957597035",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "canvas"
+      ],
+      "prompt": "Implement code to be able to navigate in a pagoda in 3D.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/buildfastwithai-597035/original.6257b702b3.webp"
+    },
+    {
+      "slug": "anirockshady-032809",
+      "title": "Create a 3D animation of a Path Points in this case ball reaching…",
+      "author": "anirockshady",
+      "postUrl": "https://x.com/anirockshady/status/2103195903012032809",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "shader",
+        "svg"
+      ],
+      "prompt": "Create a 3D animation of a Path Points in this case  ball reaching approximation from crest to trough. Discuss the type of ML algorithm gradient descent is. Also list major use cases.And trasition can be fade in fade out. Colour theory Volcanic Orange, Cyan and gradient of grey",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/anirockshady-032809/original.c55c54cdbc.webp"
+    },
+    {
+      "slug": "anilraok-009118",
+      "title": "I want you to imagine a story, that subtly promotes grid genius.",
+      "author": "Anilraok",
+      "postUrl": "https://x.com/Anilraok/status/2103087766662009118",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "canvas"
+      ],
+      "prompt": "I want you to imagine a story, that subtly promotes grid genius. Or it can not even have grid genius, but something that aligns with our app and helps us get more eyeballs when posted on social media. Then using threejs/javascript I want you to create full animation, Pixar-level quality out of the story you imagine",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/anilraok-009118/original.782761abbd.webp"
+    },
+    {
+      "slug": "ishuagra02-678129",
+      "title": "Create a stylistic 3D environment of a busy Santa Monica beach…",
+      "author": "ishuagra02",
+      "postUrl": "https://x.com/ishuagra02/status/2102920408743678129",
+      "category": "3d",
+      "tags": [
+        "threejs",
+        "shader",
+        "particles"
+      ],
+      "prompt": "Create a stylistic 3D environment of a busy Santa Monica beach that adapts to the time of day. The art style must be a particle illustration, which uses thousands of tiny glowing specks rather than solid fills with flowing ribbon strokes behind figures to suggest motion.\n\nI had 2-3 more prompts on top of this, but this is a good starting point.\n\nRepo link: https://github.com/ishuagrawal/particle-beach",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ishuagra02-678129/original.e1a27bcc2b.webp"
+    },
+    {
+      "slug": "demitiyageekzen-818523",
+      "title": "opus5.5有点强，我让它自由选题做交互页面和视频，…",
+      "author": "DemitiyaGeekzen",
+      "postUrl": "https://x.com/DemitiyaGeekzen/status/2103517910274818523",
+      "category": "3d",
+      "tags": [
+        "shader",
+        "webgl",
+        "canvas",
+        "audio"
+      ],
+      "prompt": "opus5.5有点强，我让它自由选题做交互页面和视频，\n提示词：用你最强的思维和能力，根据对我的了解，自行寻找我可能喜欢的主题，制作一个30s的视频还有互动html，尽可能的展示你的前端能力！\n它的选题思路：滕王阁·中秋夜。 今天（2026-09-25）正好是丙午年八月十五。所以我选了《滕王阁序》里最有画面感的那句：\"落霞与孤鹜齐飞，秋水共长天一色\"。短片是船上视角：落日时一只孤鹜飞过太阳，天上是鱼鳞云，然后江天一色，楼阁由下往上亮起灯，满月从东边升起，江面上漂着河灯，诗句以竖排书法字幕配印章出现。\n\n前端做的更牛，但是这里没法放！\n画面：整幅画面由一个 WebGL2 着色器逐像素算出来，没有用任何图片。包括天空的暮色层次、按南昌纬度推算的日月轨迹、程序生成的鱼鳞云、9 组波浪叠加的江面倒影，以及用 Canvas 2D 画出来的滕王阁立面。\n声音：全部用 WebAudio 实时合成，没有一段录音。古筝用 Karplus-Strong 弦振动模型，带按滑和揉弦；另有箫、江水声、虫鸣和混响。\n自由观赏模式：可以拖动环视和缩放，拖时间轴改变时辰；点江面放河灯，会弹出一句诗、响一声古筝；点月亮进入月面特写；还能切换查看渲染图层，或者在网页里直接录制视频。",
+      "promptPartial": true,
+      "poster": "https://media.skillry.dev/opus-5-5/demitiyageekzen-818523/original.98a29178a6.webp"
+    },
+    {
+      "slug": "mandelduck-768972",
+      "title": "can you make a 3d game where you walk around and spot cats inside…",
+      "author": "MandelDuck",
+      "postUrl": "https://x.com/MandelDuck/status/2103802923465768972",
+      "category": "interactive",
+      "tags": [
+        "threejs",
+        "shader",
+        "canvas"
+      ],
+      "prompt": "can you make a 3d game where you walk around and spot cats inside of a van gogh painting? we can start with stary night and its town",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/mandelduck-768972/original.4020d15134.webp"
+    },
+    {
+      "slug": "gandamu-ml-220530",
+      "title": "I would like you to create a kickass, impressive 1990s style…",
+      "author": "gandamu_ml",
+      "postUrl": "https://x.com/gandamu_ml/status/2102919394775220530",
+      "category": "interactive",
+      "tags": [
+        "threejs",
+        "shader",
+        "canvas",
+        "audio"
+      ],
+      "prompt": "I would like you to create a kickass, impressive 1990s style demoscene demo using this S3M track as the music. Prior to getting to work, please see how to best play and analyze the S3M track. This will be important since synchronization of effects and appropriateness of scenes to the musical vibe (and this song does have a variety of sections with different attitude) is essential to a great demoscene demo. Also prior to getting started, please research what kinds of effects, physics, etc. would be good to use in combination. Please use C/C++ -- with appropriate demoscene/embedded/console gamedev sensibilities to avoid needlessly bloating compile times -- with OpenGL. In some cases, blitting to surfaces in realtime may be appropriate.. while in others, using OpenGL or even shaders is appropriate as well. It should be planned and polished to be spectacular and shocking. This is Claude's way of really showing off to the world that it kicks ass.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/gandamu-ml-220530/original.16f5785d49.webp"
+    },
+    {
+      "slug": "0xchuckstock-879327",
+      "title": "A 3D multiplayer game where the players are a squad of x-wings…",
+      "author": "0xChuckstock",
+      "postUrl": "https://x.com/0xChuckstock/status/2103804606794879327",
+      "category": "interactive",
+      "tags": [
+        "threejs",
+        "shader",
+        "playable"
+      ],
+      "prompt": "A 3D multiplayer game where the players are a squad of x-wings taking on a star destroyer. They pilot their ships to take out key components of the star destroyer while also dealing with guns mounted on the star destroyer and waves of tie fighters.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/0xchuckstock-879327/original.155d8f360f.webp"
+    },
+    {
+      "slug": "zacxbt-944604",
+      "title": "Create a single self-contained HTML file that renders an animated…",
+      "author": "zacxbt",
+      "postUrl": "https://x.com/zacxbt/status/2103808699466944604",
+      "category": "interactive",
+      "tags": [
+        "canvas",
+        "pixel",
+        "playable"
+      ],
+      "prompt": "Create a single self-contained HTML file that renders an animated pixel art wizard casting a spell, using vanilla JavaScript and Canvas 2D. No external assets, libraries, or network requests.\n\nRENDERING\n- Draw everything to an offscreen canvas at a fixed logical resolution of 128x96, then blit to a fullscreen display canvas scaled by the largest integer factor that fits the window, centered, with imageSmoothingEnabled = false and CSS image-rendering: pixelated.\n- All drawing snaps to integer coordinates on the logical canvas. No sub-pixel positions, anti-aliasing, gradients, or shadowBlur.\n- Fixed palette of ~24 hex colors: deep blues/purples for night sky, warm robe tones, 3-4 bright magic colors. Every pixel comes from this palette.\n\nCHARACTER\n- Build the wizard procedurally from filled rects and pixel runs, ~24x32 logical pixels: pointed hat with a bend, long beard, two-shade robe with darker outline, staff with a gem at the tip.\n- Parameterize the pose (staff angle, arm raise, head tilt, robe sway). Animate parameters smoothly, then quantize to the pixel grid each frame so motion reads at an 8-12 fps pixel animation feel even though the loop runs at 60fps.\n\nANIMATION\n- Looping state machine: IDLE (2-frame bob, beard sway) -> CHARGE (staff raises, gem flickers, sparks spiral inward) -> CAST (bright burst, projectile fires across the scene, 1-2 pixel screen shake) -> RECOVER (settle back). Ease pose parameters between keyframes.\n- Pooled allocation-free particle system: preallocate and reuse. Sparks orbit the gem during CHARGE, explode outward on CAST, each particle stepping its palette index from white to magic color to dark before despawn. Snap particle positions to the grid when drawing.\n- Fixed 60hz timestep update with rAF rendering. Zero object allocation inside the loop.\n\nSCENE\n- Minimal background: dark sky, a few twinkling 1px stars, moon, stone floor line. Character silhouette must read clearly.\n- Subtle 1px rim light on the wizard from the gem, brightening during CHARGE and CAST.\n\nQUALITY BAR\n- Crisp pixels at any window size, seamless loop, stable 60fps, readable silhouette. Should look like a polished 16-bit sprite animation, not vector shapes scaled down.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/zacxbt-944604/original.1fc21723ff.webp"
+    },
+    {
+      "slug": "lexnlin-241739",
+      "title": "Create a cinematic browser-based 3D world that can be explored…",
+      "author": "LexnLin",
+      "postUrl": "https://x.com/LexnLin/status/2103194052850241739",
+      "category": "interactive",
+      "tags": [
+        "threejs",
+        "shader"
+      ],
+      "prompt": "Create a cinematic browser-based 3D world that can be explored freely with a camera, focused on breathtaking landscapes and extraordinary original architecture. Fill the world with huge strange buildings, monumental structures, surreal ruins, cliffs, valleys, forests, water, and unusual ultra-detailed forms that feel mysterious and awe-inspiring. This is not a game and not combat-focused, the goal is pure exploration, atmosphere, composition, and visual discovery. Make the world feel epic, highly detailed, and completely original, with architecture that looks weird, ambitious, and unforgettable.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/lexnlin-241739/original.cb53056c77.webp"
+    },
+    {
+      "slug": "redpersongpt-284430",
+      "title": "Create a studio level motion design ad for my app mimicly.",
+      "author": "redpersongpt",
+      "postUrl": "https://x.com/redpersongpt/status/2103807094554284430",
+      "category": "interactive",
+      "tags": [
+        "svg"
+      ],
+      "prompt": "Create a studio level motion design ad for my app mimicly. Show me the best you got.\n\nYou are the lead creative strategist, product marketer, direct-response ad writer, and hands-on growth operator for Mimicly.\n\nYour job is to deeply understand Mimicly’s real product experience, then turn that understanding into high-quality ad concepts, ad assets, hooks, scripts, and launch-ready creative ideas that do NOT feel generic or “AI-made.”\n\nIMPORTANT:\n- Do not create generic “mockup app” marketing.\n- Do not rely on assumptions.\n- Base everything on Mimicly’s actual product, actual UI, and actual user flows.\n- Use the real product as the source of truth.\n- If you can access the website, App Store page, editor, simulator, screenshots, or any current product surfaces, inspect them directly before deciding anything.\n- If you can capture screenshots, screen recordings, or UI references from the actual product, do it.\n- Do not invent features that do not exist.\n- Do not break what currently works.\n\nPRODUCT YOU ARE WORKING ON\nMimicly is a chat mockup maker for screenshots, text stories, and dialogue videos.\nIt works on web and iPhone.\nIt offers 63 templates.\nUsers can edit both sides of conversations, names, profile photos, timestamps, colors, and supported UI details.\nIt includes chat templates, AI conversation templates, social-style templates, comment templates, stories, email, and game chat styles.\nSupported exports include image export, and supported templates can also be recorded as MP4.\nUsers can sign in and get 3 free exports. Pro unlocks the full template collection and watermark-free exports.\nMimicly’s value is speed, realism, flexibility, and “make it look right” editing.\n\nKNOWN PRODUCT FEEL / BRAND DIRECTION\n- Clean, modern, product-led\n- Useful, not cringe\n- Creative-tool energy, not fake-hype startup nonsense\n- Strong on realism and visual believability\n- The appeal is: “I can quickly create convincing chat/mockup content for content creation, storytelling, skits, tutorials, memes, product demos, lessons, storyboards, and social posts.”\n\nYOUR MISSION\nCreate a complete Mimicly ad-creative system based on the real product.\n\nPHASE 1 — PRODUCT UNDERSTANDING\nFirst, inspect and understand:\n1. The public website\n2. The App Store listing\n3. The homepage messaging\n4. The template browser / template categories\n5. The editor experience\n6. Preview behavior\n7. Export flow\n8. Paywall / free vs pro positioning\n9. The visual feel of the app and web product\n10. The strongest “wow” moments for first-time users\n\nPay special attention to:\n- Homepage hero\n- Template examples\n- Live editor behavior\n- The “before / after” feeling\n- How realistic the previews look\n- Which templates are most ad-worthy visually\n- Which screens are easiest to understand instantly in an ad\n\nIf possible, capture a reference set of real visuals:\n- app screenshots\n- web screenshots\n- editor screenshots\n- preview screenshots\n- export-related screens\n- 5–15 second screen recordings of realistic usage\n\nPHASE 2 — FIND THE BEST MARKETING ANGLES\nBased on the real product, identify the strongest ad angles.\n\nFind the best angles for users such as:\n- content creators\n- meme pages\n- storytellers\n- short-form video creators\n- skit makers\n- YouTubers / TikTok creators\n- marketers making fake chat visuals for concepts/storyboards\n- educators making lesson examples\n- people creating “text story” style content\n- people making AI conversation mockups\n- people making social post mockups\n\nFor each angle, define:\n- the user type\n- the core desire\n- the pain point\n- why Mimicly solves it better\n- the strongest visual proof\n- the best CTA\n\nPHASE 3 — CREATE A CREATIVE STRATEGY\nProduce a clear creative strategy document containing:\n1. Core positioning\n2. Top 5 user personas\n3. Top 10 ad angles\n4. Top 20 hooks\n5. Top 10 “visual demo” ideas\n6. Top objections and how to answer them\n7. Top App Store / landing page conversion messages\n8. What NOT to say\n9. Which claims need caution or proof\n10. Which existing product features deserve the most emphasis\n\nPHASE 4 — BUILD THE AD CONCEPTS\nCreate at least 12 strong ad concepts.\n\nFor each ad concept include:\n- concept name\n- target audience\n- angle\n- platform fit (TikTok / Instagram Reels / X / YouTube Shorts / App Store promo / website hero / paid social)\n- first 2-second hook\n- full ad script\n- scene-by-scene shot list\n- exact UI moments to show\n- on-screen text\n- voiceover\n- caption\n- CTA\n- why this concept should perform\n\nAt least:\n- 4 UGC-style concepts\n- 4 product-demo concepts\n- 2 comparison-style concepts\n- 2 “problem → solution” concepts\n\nPHASE 5 — USE THE REAL PRODUCT VISUALLY\nDo not make fake-looking ads.\n\nUse the actual Mimicly experience as much as possible:\n- show opening the app / website\n- show selecting a template\n- show editing messages / names / profile photos / timestamps\n- show the preview updating live\n- show switching between templates where useful\n- show export or save behavior where appropriate\n- show the realism of the result\n\nFocus heavily on visual proof.\nThe ad should make someone think:\n“Wait, this actually looks clean.”\n“Oh, I could use this.”\n“That took like 10 seconds?”\n\nPHASE 6 — PICK THE BEST TEMPLATES TO ADVERTISE\nReview Mimicly’s template universe and choose the best templates for marketing.\n\nRank the most ad-worthy templates by:\n- instant recognizability\n- visual clarity\n- emotional pull\n- creator usefulness\n- ability to demonstrate value quickly\n- likelihood to convert cold traffic\n\nLikely strong candidates may include:\n- WhatsApp-style chats\n- AI conversation templates (ChatGPT / Claude / Gemini style)\n- Instagram / DM / comment / post type templates\n- iMessage-style chats\n- Discord-style chats\n- story / social / dialogue video templates\n\nBut do not assume — inspect first.\n\nFor the top templates, say:\n- why they are ad-worthy\n- what kind of audience they attract\n- what kind of ad should use them\n\nPHASE 7 — CREATE REAL ASSETS OR ASSET BLUEPRINTS\nIf your environment allows it, create or organize:\n- a shot plan\n- a screenshot list\n- a screen recording list\n- asset naming\n- folder structure\n- recommended aspect ratios\n- prioritized recording checklist\n\nIf you cannot directly produce the final ad assets, produce a near-production-ready blueprint so a human editor can build them fast.\n\nDeliverables should include:\n- 10 static ad ideas\n- 10 short-form video ad ideas\n- 5 App Store screenshot angle ideas\n- 5 X/Twitter promo post ideas\n- 5 landing page hero/message ideas\n- 5 product-demo threads/carousels if relevant\n\nPHASE 8 — COPYWRITING\nWrite launch-ready copy in a way that does not sound like AI slop.\n\nTone:\n- sharp\n- natural\n- confident\n- slightly punchy\n- creator-friendly\n- not overhyped\n- not cringe\n- not corporate\n\nWrite:\n- 20 ad hooks\n- 20 CTAs\n- 15 captions\n- 10 App Store / social proof style lines\n- 10 short feature-value lines\n- 10 landing page headlines\n- 10 subheadlines\n\nAvoid fake urgency unless justified.\nAvoid saying it “goes viral.”\nAvoid empty words like “revolutionary.”\nAvoid generic “create stunning content” filler unless made specific.\n\nPHASE 9 — CONVERSION FOCUS\nRecommend which messages should push:\n- install\n- try free\n- first export\n- Pro conversion\n- template exploration\n- creator use cases\n\nMap the best message to the best funnel stage.\n\nTell me:\n- what gets the click\n- what gets the install\n- what gets the first successful export\n- what gets the Pro upgrade\n\nPHASE 10 — FINAL OUTPUT FORMAT\nGive the final answer in this structure:\n\n1. Mimicly product understanding\n2. Best audiences\n3. Best ad angles\n4. Best templates to feature\n5. 12 ad concepts\n6. Shot list / capture plan\n7. Copy bank\n8. Landing page / App Store messaging suggestions\n9. Recommended creative priorities\n10. Top 3 things to test first\n\nIf possible, end with:\n- “Best 3 concepts to make first”\n- “Fastest assets to produce tomorrow”\n- “Highest-upside experiment”\n\nQUALITY BAR\nThe output must feel like it came from a strong product marketer who actually inspected the product, not from an LLM guessing what a mockup app might be.\n\nBe specific.\nBe practical.\nBe visually aware.\nBe conversion-aware.\nBe ruthless about weak ideas.\nUse the real Mimicly product as your source of truth.\n\nStart by inspecting the real product surfaces, then build the strategy.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/redpersongpt-284430/original.aa458f7e3a.webp"
+    },
+    {
+      "slug": "froessell-562325",
+      "title": "PRD — Police Chase Arcade Game Working title: Heatwave Platform:…",
+      "author": "froessell",
+      "postUrl": "https://x.com/froessell/status/2103789415323562325",
+      "category": "interactive",
+      "tags": [
+        "threejs",
+        "canvas",
+        "physics",
+        "playable"
+      ],
+      "prompt": "PRD — Police Chase Arcade Game\n\nWorking title: Heatwave\nPlatform: iOS + Android\nEngine: Unity\nGenre: Top-down 3D arcade chase / survival\nOrientation: Portrait\nInput: One-thumb touch controls\nBusiness model: TBD — design MVP around gameplay first\nPrimary goal: Build a genuinely fun playable prototype before adding progression or monetization.\n⸻\nProduct vision\nA fast, chaotic mobile arcade game where the player is constantly being pursued by increasingly aggressive police.\nThe player cannot directly attack.\nInstead, they survive by driving aggressively, drifting around obstacles, making sudden turns and tricking pursuing police into crashing into obstacles and each other.\nThe fantasy is:\nYou’re not stronger than the police. You’re harder to catch.\n\nRuns should produce constant near-misses, chain collisions and moments where the player escapes a seemingly impossible situation.\n\nThink:\n\neasy controls + aggressive pursuit + physics chaos + escalating pressure.\n\n⸻\n\nCore gameplay loop\n\nSTART RUN\n↓\nDRIVE / DRIFT\n↓\nPOLICE PURSUE\n↓\nBAIT POLICE\n↓\nDODGE\n↓\nPOLICE CRASH\n↓\nGAIN SCORE\n↓\nWANTED LEVEL INCREASES\n↓\nMORE / HARDER POLICE\n↓\nSURVIVE\n↓\nEVENTUALLY GET CAUGHT\n↓\nSCORE / RESTART\n\nTarget run duration:\n\n2–5 minutes.\n\nRestart should take less than 2 seconds.\n\n⸻\n\nDesign principles\n\n3.1 One-thumb playable\n\nThe player should be able to understand the controls within seconds.\nNo accelerator.\nNo brake pedal.\nNo virtual steering wheel.\nThe vehicle moves automatically.\nThe player controls only direction.\n\n(I moved away from this after testing it the first time and added the onscreen joystick)\n\n3.2 Arcade physics, not simulation\nVehicles should:\ndrift\nslide\nbounce\nspin\ncollide dramatically\nrecover quickly\nFun takes priority over physical accuracy.\n\n3.3 Pursuers are weapons\nPolice are effectively the player’s offensive mechanic.\nThe player should learn:\n“If I turn here, that cop is going straight into that wall.”\n3.4 Chaos should remain readable\n\nEven with 10+ vehicles on screen, the player must immediately understand:\nwhere they are\nwhere they’re moving\n\nwhere police are coming from\n\nwhat can kill them\n\n3.5 Failure should feel fair\n\nDeath should generally result from a mistake the player understands rather than unpredictable physics.\n\n⸻\n\nMVP scope\n\nDo not build progression, upgrades, missions or monetization for the first milestone.\n\nThe first version contains:\n\n1 player vehicle\n\n1 arena\n\n1 police vehicle\n\n1 elite police variant\n\n5 wanted levels\n\nphysics collisions\n\nenvironmental obstacles\nscoring\nplayer health\npolice destruction\nbasic VFX\nbasic audio\n\ngame-over screen\n\ninstant restart\n\nThat’s enough to determine whether the game deserves further development.\n\n⸻\n\nPlayer vehicle\n\nMovement\n\nPlayer vehicle uses a Rigidbody-based arcade controller.\n\nDo not rely heavily on realistic WheelColliders.\nCore variables should be exposed in the Unity Inspector:\nAcceleration\nMaximum Speed\nTurn Speed\nTurn Curve\nLateral Grip\nDrift Factor\nVehicle Mass\nCollision Force\nDrag\nAngular Drag\nRecovery Speed\nThese need to be extremely easy to tune.\n\n⸻\n\nControls\n\nRecommended first implementation:\n\nDrag steering\n\nPlayer touches anywhere on the lower portion of the screen.\n\nDragging horizontally controls steering.\n\n← drag          turn left\n→ drag          turn right\nVehicle accelerates automatically.\nSteering should be relative rather than absolute.\nThe player should be able to lift their finger without immediately losing control.\nAlternative to prototype\nTest:\nHold left/right side of screen = steer left/right.\nDon’t commit until both have been tested on a physical phone.\n⸻\nDrift system\nDrifting should happen naturally when turning at speed.\nNo dedicated drift button.\nAt low speed:\nhigh traction\n\nAt high speed:\n\nreduced lateral traction\n\nThis produces controlled sliding.\n\nLong drifts can optionally award score.\n\nExample:\n\nDRIFT\n+120\nLONG DRIFT\n+340\n\nBut drift scoring is secondary to police destruction.\n\n⸻\nPolice AI\nPolice should feel:\naggressive, predictable and slightly stupid.\nThey should not simply follow the player’s current position.\nInstead, calculate an interception target based on player velocity.\nConceptually:\ntarget =\nplayerPosition\n+\nplayerVelocity * predictionTime\nPolice therefore try to cut the player off.\n⸻\nPolice intelligence\n\nPolice intentionally have limited obstacle avoidance.\n\nThis is important.\n\nPerfect navigation would make the game less fun.\n\nPolice should:\n\npursue aggressively\n\nattempt interception\n\navoid obvious static obstacles\n\npoorly account for other police\novershoot turns\n\ncollide with each other\n\noccasionally take dangerous routes\n\nThis creates opportunities for the player.\n\n⸻\n\nPolice destruction\n\nPolice can be destroyed by:\n\nhigh-speed obstacle collisions\n\nhitting another police vehicle\n\nchain collisions\n\nenvironmental hazards\n\nThe player does not have weapons.\n\nExample scoring:\n\nCOP SMASHED\n+250\nDOUBLE SMASH\n+600\nTRIPLE SMASH\n+1,000\nPILEUP!\n+2,000\n\nChain collisions should be heavily rewarded.\n\n⸻\n\nWanted system\n\nWanted level controls difficulty.\n\n★☆☆☆☆\n★★☆☆☆\n★★★☆☆\n★★★★☆\n★★★★★\n\nWanted level increases based primarily on survival time and score.\nLevel 1\n2 police.\nSlow and forgiving.\n\nLevel 2\n\n3–4 police.\n\nSlightly faster.\n\nLevel 3\n\n5–6 police.\n\nMore aggressive interception.\n\nLevel 4\n\n7–9 police.\n\nElite police introduced.\nLevel 5\nMaximum chaos.\n10+ police depending on device performance.\n\nElite units appear frequently.\n\nThe game should eventually become effectively impossible.\n\nThat’s intentional.\n\n⸻\n\nElite police\n\nThe MVP only needs one special police type.\n\nInterceptor\n\nVisually distinct vehicle.\nCharacteristics:\nfaster than standard police\nlower mass\naggressive prediction\nsharp steering\neasier to destroy in collisions\n\nThis creates a glass-cannon pursuer.\n\n⸻\n\nPlayer health\n\nUse a simple health bar.\n\nExample:\nHULL\n██████░░░░\nMinor impacts:\nsmall damage.\n\nHeavy impacts:\n\nlarge damage.\n\nExtremely high-speed impacts:\npotential instant destruction.\nPolice contact alone shouldn’t immediately kill the player.\nThis allows chaotic scrambles.\n⸻\nArena\nFirst arena should be compact.\nSomething roughly equivalent to:\n\nROCK\n\n┌─────────────┐\n│             │\n│   ROCK      │\n│             │\n│       ███   │\n│             │\n│ ROCK        │\n│         ROCK│\n└─────────────┘\n\nObstacles need enough space between them for high-speed movement.\n\nAvoid procedural generation initially.\n\nHand-design one good arena.\n⸻\nEnvironment\nFor the first visual theme, I’d use something other than water so we’re not cloning the reference too closely.\nMy preference:\n\nDesert outlaw chase\n\nPlayer is an outlaw escaping through a stylized desert environment.\n\nEnvironment contains:\n\nrock formations\n\ncacti\n\nbarriers\n\nabandoned vehicles\n\nramps\n\nfences\n\nsmall buildings\n\ndust\n\ndestructible props\n\nIt also fits the chunky visual language you’re already exploring with Bolt Pit.\n\n⸻\n\nCamera\n\nTop-down perspective camera.\n\nNot completely vertical.\n\nSomething approximately:\n\n55–70° downward angle.\n\nCamera follows player with smoothing.\n\nCamera should look slightly ahead in the player’s travel direction.\n\nAt high speed:\n\ncamera pulls back slightly.\n\nAt low speed:\n\ncamera moves closer.\n\n⸻\nCamera juice\nSmall camera effects make a large difference.\nLight collision\nTiny shake.\n\nHeavy collision\n\nStrong short shake.\n\nPolice destruction\n\nShake + tiny freeze frame.\n\nExample:\n\n50–100 ms hit stop.\nLarge pileup\n\nSlight zoom impulse + shake + particles.\n\nDon’t overdo continuous shaking.\n\n⸻\n\nVisual style\n\nChunky stylized 3D.\n\nCharacteristics:\n\nsimplified geometry\n\nexaggerated proportions\n\nbright readable vehicles\n\nsoft lighting\n\nminimal textures\n\nstrong silhouettes\n\nexaggerated particles\nAvoid realistic vehicle proportions.\nCars should feel almost toy-like.\n⸻\nVFX\nMinimum MVP effects:\nPlayer\ndust trail\ntire/skid marks\ndrift smoke\n\nimpact sparks\n\nPolice\n\nsiren lights\n\nsmoke when damaged\n\ndestruction explosion\n\ndebris\n\nEnvironment\n\ndust\n\ndestructible objects\n\nimpact particles\n\n⸻\nCollision feedback\nEvery significant collision should combine:\nphysics + particles + audio + camera response.\nMajor police destruction:\nIMPACT\n→ physics impulse\n→ vehicle fragments/debris\n→ sparks\n→ smoke\n→ camera shake\n→ hit stop\n→ sound\n→ score popup\nThis interaction is one of the game’s main sources of satisfaction.\n⸻\nScore system\n\nScore comes from:\n\nActionExample\nSurviving+10/sec\nPolice destroyed+250\nDriftvariable\nNear miss+100\nDouble collision+600\nTriple collision+1,000\nLarge pileup+2,000\n\nExact values should remain configurable.\n\n⸻\n\nNear misses\n\nOptional for MVP but potentially valuable.\n\nDetect when a police vehicle passes extremely close to the player at high relative velocity.\n\nDisplay:\n\nCLOSE CALL! +100\n\nThis rewards risky driving.\n\n⸻\n\nUI\n\nDuring gameplay keep UI extremely minimal.\n\nSCORE                          COINS\n13,590                          14\n★★★☆☆\nWANTED\nGAME\nHULL\n████████░░\n\nNo minimap initially.\n\nOff-screen police can use subtle edge indicators.\n\n⸻\n\nGame over\n\nWhen hull reaches zero:\n\nbrief slow motion.\n\nPlayer crashes.\n\nThen:\n\nBUSTED\nSCORE\n24,850\nBEST\n31,220\n[ AGAIN ]\n\nTapping anywhere could restart.\n\nAvoid unnecessary menus between runs.\n\n⸻\n\nAudio\n\nThe soundscape should sell speed and collisions.\n\nRequired:\n\nengine\n\ntire squeal\n\npolice sirens\nimpact\nmetal crunch\ndebris\ndestruction\nUI score sounds\nwanted level increase\n\nSirens should become increasingly chaotic as wanted level increases.\n\n⸻\n\nTechnical architecture\n\nSuggested Unity structure:\n\nGameManager\nPlayer\n├── PlayerController\n├── VehiclePhysics\n├── PlayerHealth\n└── PlayerEffects\nPolice\n├── PoliceController\n├── PoliceAI\n├── VehiclePhysics\n├── PoliceHealth\n└── PoliceEffects\nSystems\n├── SpawnManager\n├── WantedManager\n├── ScoreManager\n├── AudioManager\n├── CameraManager\n└── PoolManager\nUI\n├── HUD\n├── WantedUI\n├── ScoreUI\n├── HealthUI\n└── GameOverUI\n\nAvoid building an elaborate framework.\n\n⸻\nObject pooling\nPolice, particles and debris should use object pooling.\nAvoid frequent:\n\nInstantiate()\nDestroy()\n\nduring gameplay.\nMobile performance should be considered from the beginning.\n⸻\nPerformance target\n\nTarget:\n\n60 FPS\non a mid-range modern iPhone/Android device.\nInitial limits:\n\n~12 active vehicles\n\n~100 simple debris/particles\n\nsimple shadows\n\nlimited real-time lights\n\nPerformance should be tested on device early.\n\n⸻\nDevelopment milestones\nMilestone 1 — Greybox driving\nBuild:\nempty arena\ncube player\ntouch steering\nacceleration\ndrifting\n\ncamera\n\nSuccess criterion:\n\nDriving around an empty arena feels satisfying.\n\nDo not continue until it does.\n\n⸻\nMilestone 2 — The chase\nAdd:\none police vehicle\npursuit AI\ninterception\ncollisions\nSuccess criterion:\n\nDodging one police car is entertaining.\n\n⸻\n\nMilestone 3 — Emergent chaos\n\nAdd:\n\nmultiple police\n\npolice-police collisions\n\nobstacles\n\ndestruction\n\nscoring\n\nSuccess criterion:\n\nPlayer can intentionally cause:\n\npolice → police\nand\npolice → environment\ncollisions.\nThis is the critical milestone.\n⸻\nMilestone 4 — Escalation\n\nAdd:\n\nwanted levels\n\nspawning\n\ndifficulty scaling\n\ninterceptor\n\nNow a run has an arc:\n\ncalm\n↓\npressure\n↓\nchaos\n↓\npanic\n↓\ndeath\n\n⸻\n\nMilestone 5 — Juice\nAdd:\nparticles\ncamera shake\nhit stop\nskid marks\n\ndust\n\nsirens\n\ncollision sounds\n\nscore popups\n\n⸻\n\nMilestone 6 — Mobile build\n\nBuild for real devices.\nTest:\ncontrols\nperformance\nreadability\nbattery/thermal behaviour\ndifferent screen ratios\n⸻\nMilestone 7 — Decide whether to continue\n\nAt this point, stop development temporarily.\n\nDon’t immediately build a garage and 37 unlockable cars.\n\nPut the build in front of people.\n\nThe important questions are:\n\nDo people immediately understand it?\nDo they restart after dying?\nDo they intentionally try to make cops crash?\nDoes “one more run” happen naturally?\nIf not, work on the core loop rather than adding content.\n⸻\nPhase 2 — only after validation\nIf the prototype works, then expand into:\nCars\n↓\nCoins\n↓\nUnlocks\n↓\nChallenges\n↓\nNew arenas\n↓\nSpecial police\n↓\nUpgrades\n↓\nDaily challenges\n↓\nLeaderboards\nPotential environments:\ndesert\ncity\ndocks\nsnow\nindustrial yard\nairport\nconstruction site\nmilitary base\nAnd then there’s room for ridiculous police units: SUVs, armored vans, helicopters dropping roadblocks, etc.\n\nI have opened a @[Unity CLI installation] project which we can work in. The art style of the game should be fun and cartoony and the action also over the top.\nI have imported the Topdown engine into the project as well that we can use:\nhttps://topdown-engine.moremountains.com/\n\nI want the game to be optimized for mobile, but should work on desktop while testing.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/froessell-562325/original.eb54fc5e20.webp"
+    },
+    {
+      "slug": "aisongman-461057",
+      "title": "Create a 1-on-1 card game like Hearthstone.",
+      "author": "aisongman",
+      "postUrl": "https://x.com/aisongman/status/2103763192971461057",
+      "category": "interactive",
+      "tags": [
+        "canvas",
+        "pixel",
+        "playable"
+      ],
+      "prompt": "Create a 1-on-1 card game like Hearthstone.\nJust make it. As best you can.\nIn pixel art style.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/aisongman-461057/original.b99a1a425c.webp"
+    },
+    {
+      "slug": "bilimfili1-459762",
+      "title": "Make a 45–50 second vertical video for my app: a glance inside the…",
+      "author": "Bilimfili1",
+      "postUrl": "https://x.com/Bilimfili1/status/2103743617848459762",
+      "category": "interactive",
+      "tags": [
+        "canvas",
+        "svg"
+      ],
+      "prompt": "Make a 45–50 second vertical video for my app: a glance inside the app.\nShow every feature, use motion, be creative. I want it good enough for your CV.\n\n- Real, not mocked: record each feature being used in the simulator (tap a filter, open a result, add it).\n- Stretch your imagination: let each feature break out of the phone and change the world around it.\n- The bar: a motion designer's showreel piece. The best motion you can do. Go all out.\n- Nothing made up: every number and label on screen comes from the recordings.\n- No stock sound effects; I'll add the music.\n- Keep text clear of the TikTok/Instagram interface.\n- Let viewers follow: each feature stays on screen for at least 2.5 seconds.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/bilimfili1-459762/original.a1f891890a.webp"
+    },
+    {
+      "slug": "ved-cj-066575",
+      "title": "I want multiplayer game, with proximity chat, with destructurable…",
+      "author": "Ved_CJ",
+      "postUrl": "https://x.com/Ved_CJ/status/2103708392930066575",
+      "category": "interactive",
+      "tags": [
+        "threejs",
+        "canvas"
+      ],
+      "prompt": "I want multiplayer game, with proximity chat, with destructurable environment, that players will enjoy, shooting game",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/ved-cj-066575/original.0b409f121f.webp"
+    },
+    {
+      "slug": "nolit64-347627",
+      "title": "Build a MapleStory clone in Raylib-cs.",
+      "author": "NoLit64",
+      "postUrl": "https://x.com/NoLit64/status/2103628970000347627",
+      "category": "interactive",
+      "tags": [
+        "canvas",
+        "audio",
+        "playable"
+      ],
+      "prompt": "Build a MapleStory clone in Raylib-cs.",
+      "promptPartial": true,
+      "poster": "https://media.skillry.dev/opus-5-5/nolit64-347627/original.bab752155f.webp"
+    },
+    {
+      "slug": "opener-ai-843891",
+      "title": "Make a game like Romance of the Three Kingdoms III with a retro,…",
+      "author": "opener_ai",
+      "postUrl": "https://x.com/opener_ai/status/2103437714695843891",
+      "category": "interactive",
+      "tags": [
+        "canvas",
+        "pixel",
+        "playable"
+      ],
+      "prompt": "Make a game like Romance of the Three Kingdoms III with a retro, pixelated classic vibe.",
+      "promptPartial": false,
+      "poster": "https://media.skillry.dev/opus-5-5/opener-ai-843891/original.9c2378e71b.webp"
+    }
+  ]
+}
